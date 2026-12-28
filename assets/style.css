@@ -125,6 +125,7 @@ section{padding:64px 0}
 /* notes + quiz */
 .note{background:rgba(245,130,31,.1);border-inline-start:4px solid var(--orange);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--ink-2)}
 .qa{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:18px 20px;margin-bottom:14px}
+.qa,.qa .q,.qa .opt,.qa .opt .k,.qa .qnum,.qa .fb,.qa .model{color:var(--ink)}
 .qa .q{font-weight:800;font-size:15.5px}
 .qa .opts{display:grid;gap:8px;margin-top:12px}
 .qa .opt{display:flex;align-items:center;gap:10px;border:1px solid var(--line-2);border-radius:10px;padding:10px 13px;font-size:14px;cursor:pointer;background:var(--paper)}
@@ -214,7 +215,7 @@ tr:last-child td{border-bottom:0}
   .sf-legal{display:block}.sf-legal>*{display:block;margin-top:6px}
 }
 /* ===== depth layer v2 ===== */
-body{background-image:radial-gradient(1200px 600px at 85% -10%,rgba(245,130,31,.07),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(14,140,140,.07),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='192' viewBox='0 0 56 96'%3E%3Cg fill='none' stroke='%230E8C8C' stroke-opacity='.07' stroke-width='1'%3E%3Cpath d='M28 0l24 14v28L28 56 4 42V14z'/%3E%3Cpath d='M28 56l24 14v28L28 112 4 98V70z'/%3E%3C/g%3E%3C/svg%3E")}
+body{background-image:radial-gradient(1200px 600px at 85% -10%,rgba(245,130,31,.07),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(14,140,140,.07),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34'%3E%3Cpath d='M0 .5h34M.5 0v34' fill='none' stroke='%230E8C8C' stroke-opacity='.055' stroke-width='1'/%3E%3C/svg%3E")}
 section{position:relative}
 .sec-tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.18em;color:var(--teal);opacity:.85;display:block;margin-bottom:6px}
 .card{position:relative;background:linear-gradient(180deg,#fff,#F7FDFC);box-shadow:0 1px 0 #fff inset,0 20px 34px -30px rgba(5,43,46,.55)}

@@ -51,24 +51,24 @@
 .el2.g3{border-top:3px solid #7C5CFF}
 
 /* reaction chain */
-.chain{max-width:1180px;margin:0 auto;padding:26px 20px 0}
+.chain{max-width:1180px;margin:26px auto 0;padding:22px 22px 6px;background:#fff;border:1px solid var(--line-2);border-radius:16px;box-shadow:0 26px 44px -40px rgba(5,43,46,.75)}
 .chain-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:10px}
 .chain-top .sym{width:52px;height:52px;border-radius:9px;background:var(--ink);color:#F4FFFE;display:grid;place-content:center;font-weight:900;font-size:20px;flex:0 0 auto}
 .chain-top h2{font-size:clamp(19px,2.4vw,26px)}
 .chain-top .meta{font-family:var(--mono);font-size:11px;color:var(--teal);display:block}
 .chain-top .go{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
 .rxflow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:4px}
-.rxstep{position:relative;padding:18px 0 20px 16px;border-inline-start:1px dashed rgba(5,43,46,.22)}
+.rxstep{position:relative;padding:16px 14px 16px 16px;border-inline-start:1px dashed rgba(5,43,46,.22)}
 .rxstep:first-child{border-inline-start:0;padding-inline-start:0}
 .rxstep .n{font-family:var(--mono);font-size:10.5px;color:var(--orange);font-weight:700}
 .rxstep h3{font-size:16px;margin-top:4px}
 .rxstep p{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.7}
-.rxstep .t{display:block;width:max-content;margin-top:9px;font-family:var(--mono);font-size:10px;padding:3px 8px;border-radius:5px;background:var(--paper-2);color:var(--ink-2)}
+.rxstep .t{display:block;width:max-content;margin-top:10px;font-family:var(--mono);font-size:10px;padding:3px 8px;border-radius:5px;background:var(--paper-2);color:var(--ink-2)}
 .rxstep .ar{position:absolute;inset-inline-start:-11px;top:26px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:1px solid var(--line-2);display:grid;place-content:center;font-size:10px;color:var(--teal)}
 .rxstep:first-child .ar{display:none}
 
 /* lab log */
-.log{max-width:1180px;margin:0 auto;padding:34px 20px 0}
+.log{max-width:1180px;margin:20px auto 0;padding:22px;background:#fff;border:1px solid var(--line-2);border-radius:16px;box-shadow:0 26px 44px -40px rgba(5,43,46,.75)}
 .log-h{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line-2);padding-bottom:8px}
 .log-h h2{font-size:clamp(19px,2.4vw,26px)}
 .log-h span{font-family:var(--mono);font-size:11px;color:var(--muted);margin-inline-start:auto}
@@ -130,7 +130,7 @@
 }
 
 /* grade bars */
-.grades{max-width:1180px;margin:0 auto;padding:34px 20px 0}
+.grades{max-width:1180px;margin:22px auto 0;padding:0 20px}
 .grades-in{display:grid;gap:10px}
 .grade{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:16px;background:#fff;border:1px solid var(--line-2);border-inline-start:5px solid var(--teal);border-radius:10px;padding:14px 18px;transition:.18s}
 .grade:nth-child(2){border-inline-start-color:var(--orange)}
