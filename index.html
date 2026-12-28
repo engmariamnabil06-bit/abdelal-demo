@@ -3,72 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الأستاذ أحمد عبدالعال — كيمياء المرحلة الثانوية</title>
-<meta name="description" content="منهج الكيمياء كجدول دوري: اضغط العنصر يفتح الدرس والخطوات والامتحان في مكانه.">
+<title>أحمد عبدالعال — كيمياء المرحلة الثانوية</title>
+<meta name="description" content="منصة كيمياء المرحلة الثانوية للأستاذ أحمد عبدالعال: شرح، مسائل، ملزمات، كويزات وامتحانات — عام وأزهر.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/ds.css?v=8">
+<link rel="stylesheet" href="assets/ds.css?v=11">
 </head>
 <body id="top">
 
-<div class="band demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
+<div class="demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
 
 <header class="nav">
   <a class="brand" href="#top">
     <img src="assets/face.png" alt="">
-    <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية · سوهاج</small></span>
+    <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية</small></span>
   </a>
   <nav class="navlinks">
-    <a href="#table">المنهج</a>
-    <a href="exam.html">الامتحان</a>
-    <a href="teacher.html">شاشة المدرس</a>
+    <a href="#grades">الصفوف</a>
+    <a href="#lessons">دروس مجانية</a>
+    <a href="#teacher">المدرس</a>
+    <a href="exam.html">الامتحانات</a>
   </nav>
-  <a class="btn btn-primary" href="login.html">دخول الطالب</a>
+  <a class="btn btn-line" href="login.html">دخول الطالب</a>
 </header>
 
-<p class="cue">اضغط على أي عنصر — الدرس والخطوات والامتحان يفتحوا في مكانهم.</p>
-
-<main class="ptable" id="table" role="tablist" aria-label="منهج الكيمياء">
-  <div class="trow" data-period="01" style="--n:2">
-    <div class="tlabel"><b>01</b><span>أولى ثانوي</span></div>
-    <button class="cell" role="tab" data-el="fd" aria-selected="false"><span class="sym">Fd</span><span class="nm">أساسيات الكيمياء</span></button>
-    <button class="cell" role="tab" data-el="cl" aria-selected="false"><span class="sym">Cl</span><span class="nm">الخواص الجمعية</span></button>
-  </div>
-  <div class="trow" data-period="02" style="--n:3">
-    <div class="tlabel"><b>02</b><span>تانية ثانوي</span></div>
-    <button class="cell" role="tab" data-el="mc" aria-selected="false"><span class="sym">Mc</span><span class="nm">التركيز المولاري</span></button>
-    <button class="cell" role="tab" data-el="sv" aria-selected="false"><span class="sym">Sv</span><span class="nm">مسائل المحاليل</span></button>
-    <button class="cell" role="tab" data-el="rr" aria-selected="false"><span class="sym">Rr</span><span class="nm">قاعدة المستطيل</span></button>
-  </div>
-  <div class="trow" data-period="03" style="--n:4">
-    <div class="tlabel"><b>03</b><span>تالتة ثانوي</span></div>
-    <button class="cell" role="tab" data-el="qa" aria-selected="false"><span class="sym">Qa</span><span class="nm">التحليل النوعي</span></button>
-    <button class="cell" role="tab" data-el="fe" aria-selected="true"><span class="sym">Fe</span><span class="nm">الحديد</span></button>
-    <button class="cell" role="tab" data-el="io" aria-selected="false"><span class="sym">Io</span><span class="nm">الكشف عن الأيونات</span></button>
-    <button class="cell" role="tab" data-el="pp" aria-selected="false"><span class="sym">Pp</span><span class="nm">امتحانات سابقة</span></button>
-  </div>
-
-  <section class="panel" id="panel" aria-live="polite">
-    <div class="panel-in">
-      <div class="panel-head">
-        <span class="big-sym" id="p-sym">Fe</span>
-        <div class="panel-title">
-          <h2 id="p-name">الحديد — الدرس الثالث</h2>
-          <span class="meta" id="p-meta">تالتة ثانوي · الفصل الثاني، الدرس الثالث</span>
-        </div>
-        <div class="stages" id="stages" role="tablist" aria-label="مراحل الدرس">
-          <button class="stage" data-stage="lesson" aria-selected="true">الدرس</button>
-          <button class="stage" data-stage="steps" aria-selected="false">الخطوات</button>
-          <button class="stage" data-stage="exam" aria-selected="false">الامتحان</button>
-          <button class="stage" data-stage="teacher" aria-selected="false">شاشة المدرس</button>
-        </div>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow r">كيمياء · أولى وتانية وتالتة ثانوي · عام وأزهر</span>
+      <h1 class="r"><em>أحمد عبدالعال</em> — الكيمياء من أول مبدأ لآخر سؤال في الامتحان.</h1>
+      <p class="r">المنهج كامل، مرتب درس ورا درس: شرح، مسائل محلولة، ملزمة، كويز، وامتحان بيتصحح فور التسليم مع الإجابة والسبب.</p>
+      <div class="cta-row r">
+        <a class="btn btn-primary" href="#lessons">ابدأ بدروس مجانية</a>
+        <a class="btn btn-ghost" href="#grades">اختار صفك</a>
       </div>
-      <div class="stage-body" id="stage-body"></div>
     </div>
-  </section>
-</main>
+    <div class="hero-fig r">
+      <span class="ghost" aria-hidden="true">Fe</span>
+      <img src="assets/portrait.png" alt="الأستاذ أحمد عبدالعال">
+    </div>
+  </div>
+</section>
 
-<footer class="band ft">
+<section class="strip">
+  <div class="wrap strip-in">
+    <div class="r"><b>٣</b><span>صفوف ثانوية</span></div>
+    <div class="r"><b>٩</b><span>موضوعات في المنهج</span></div>
+    <div class="r"><b>٥</b><span>خطوات في كل درس</span></div>
+    <div class="r"><b>١٠</b><span>سنين في تدريس الكيمياء</span></div>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow">المنصة</span>
+      <h2>اللي بتعمله المنصة، خطوة بخطوة.</h2>
+    </div>
+    <div class="features">
+      <article class="feat r"><span class="feat-n">01</span><h3>شرح مرتب بالمنهج</h3><p>كل موضوع مقسوم دروس، من أول فكرة لآخر مسألة، بالترتيب اللي بيمشي عليه المنهج.</p></article>
+      <article class="feat r"><span class="feat-n">02</span><h3>مسائل محلولة</h3><p>كل مسألة محلولة سطر بسطر، مش إجابة نهائية بس.</p></article>
+      <article class="feat r"><span class="feat-n">03</span><h3>ملزمة لكل درس</h3><p>ملزمة الدرس محفوظة في حساب الطالب، يرجع لها في أي وقت.</p></article>
+      <article class="feat r"><span class="feat-n">04</span><h3>كويز بعد كل درس</h3><p>كويز قصير بيتصحح فورًا، فالغلط بيتلحق قبل الدرس اللي بعده.</p></article>
+      <article class="feat r"><span class="feat-n">05</span><h3>امتحانات زي الامتحان</h3><p>اختيار من متعدد على شكل الامتحان، بتصحيح فوري وإجابة صحيحة وسبب.</p></article>
+      <article class="feat r"><span class="feat-n">06</span><h3>متابعة لولي الأمر</h3><p>نتيجة الطالب وتقدمه باينة لولي الأمر، مش محتاج يسأل كل يوم.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec teacher" id="teacher">
+  <div class="wrap teacher-in">
+    <div class="teacher-fig r"><img src="assets/portrait.png" alt="الأستاذ أحمد عبدالعال"></div>
+    <div class="teacher-copy">
+      <span class="eyebrow r">المدرس</span>
+      <h2 class="r">أحمد عبدالعال، كيمياء المرحلة الثانوية.</h2>
+      <p class="r">بيدرّس الكيمياء لأولى وتانية وتالتة ثانوي، عام وأزهر، من سوهاج. المنهج على المنصة هو نفسه اللي بيشرحه: نفس الترتيب، ونفس المسائل، ونفس أسئلة الامتحانات.</p>
+      <ul class="facts r">
+        <li><b>سوهاج</b><span>مكان الشرح</span></li>
+        <li><b>عام وأزهر</b><span>الفرعين</span></li>
+        <li><b>أكثر من ١٠</b><span>سنين في تدريس الكيمياء</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="words">
+  <div class="wrap">
+    <p class="words-line r">#الكيمياجى</p>
+    <span class="words-cap r">كلمة بيختم بيها بوستاته على فيسبوك.</span>
+  </div>
+</section>
+
+<section class="sec support">
+  <div class="wrap support-in">
+    <div class="support-copy">
+      <span class="eyebrow r">مساعدة</span>
+      <h2 class="r">وقفت في مسألة؟ كلّمه.</h2>
+      <p class="r">لو الدرس مش واضح أو المسألة وقفتك، ابعت على واتساب أو اتصل مباشرة.</p>
+      <div class="cta-row r">
+        <a class="btn btn-primary" href="tel:01148667935">اتصل بالأستاذ</a>
+        <a class="btn btn-line" href="https://wa.me/201148667935" target="_blank" rel="noopener">واتساب</a>
+      </div>
+    </div>
+    <div class="support-card r">
+      <span class="eyebrow">رقم الأستاذ</span>
+      <b dir="ltr">01148667935</b>
+      <span class="meta">كيمياء · المرحلة الثانوية · سوهاج</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec grades" id="grades">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow">الصفوف</span>
+      <h2>اختار صفك.</h2>
+      <p>كل صف فيه موضوعاته كجدول: كل موضوع عنصر، وتحت كل عنصر درساته.</p>
+    </div>
+    <div class="grade-grid">
+      <a class="grade r" href="course.html">
+        <img src="assets/art/g1.jpg" alt="">
+        <div class="grade-body"><span class="grade-k">٠١ · أولى ثانوي</span><b>أساسيات الكيمياء والخواص الجمعية</b><span class="grade-m">٢ موضوع، ٨ دروس</span></div>
+      </a>
+      <a class="grade r" href="course.html">
+        <img src="assets/art/g2.jpg" alt="">
+        <div class="grade-body"><span class="grade-k">٠٢ · تانية ثانوي</span><b>التركيز المولاري ومسائل المحاليل</b><span class="grade-m">٣ موضوعات، ١٢ درس</span></div>
+      </a>
+      <a class="grade r" href="course.html">
+        <img src="assets/art/g3.jpg" alt="">
+        <div class="grade-body"><span class="grade-k">٠٣ · تالتة ثانوي</span><b>التحليل النوعي والحديد والكشف عن الأيونات</b><span class="grade-m">٤ موضوعات، ١٦ درس</span></div>
+      </a>
+      <a class="grade r" href="exam.html">
+        <img src="assets/art/g4.jpg" alt="">
+        <div class="grade-body"><span class="grade-k">٠٤ · امتحانات ومراجعة</span><b>امتحانات سابقة ومراجعة على المنهج كله</b><span class="grade-m">كل الصفوف</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec lessons" id="lessons">
+  <div class="wrap">
+    <div class="sec-head r">
+      <span class="eyebrow">دروس مجانية</span>
+      <h2>ابدأ من هنا، من غير ما تدفع.</h2>
+      <p>دروس كاملة مفتوحة للكل: الشرح والملزمة والكويز.</p>
+    </div>
+    <div class="lesson-list">
+      <article class="lesson r">
+        <img class="thumb" src="assets/art/t1.jpg" alt="">
+        <div class="lesson-body">
+          <span class="badge">مجاني</span>
+          <h3>الحديد: أعداد التأكسد والتمييز بين <bdi>Fe²⁺</bdi> و<bdi>Fe³⁺</bdi></h3>
+          <span class="meta">تالتة ثانوي · الفصل الثاني · الدرس الثالث</span>
+        </div>
+        <a class="btn btn-line" href="lesson.html">افتح الدرس</a>
+      </article>
+      <article class="lesson r">
+        <img class="thumb" src="assets/art/t2.jpg" alt="">
+        <div class="lesson-body">
+          <span class="badge">مجاني</span>
+          <h3>الخواص الجمعية للمحاليل: المحلول والمذيب</h3>
+          <span class="meta">أولى ثانوي · الدورة الأولى</span>
+        </div>
+        <a class="btn btn-line" href="lesson.html">افتح الدرس</a>
+      </article>
+      <article class="lesson r">
+        <img class="thumb" src="assets/art/t3.jpg" alt="">
+        <div class="lesson-body">
+          <span class="badge">مجاني</span>
+          <h3>قاعدة المستطيل في مسائل الخلط</h3>
+          <span class="meta">تانية ثانوي · الدورة الثانية</span>
+        </div>
+        <a class="btn btn-line" href="lesson.html">افتح الدرس</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
   <div class="wrap">
     <div class="ft-in">
       <div>
@@ -93,6 +205,6 @@
   </div>
 </footer>
 
-<script src="assets/ds.js?v=8"></script>
+<script src="assets/ds.js?v=11"></script>
 </body>
 </html>
