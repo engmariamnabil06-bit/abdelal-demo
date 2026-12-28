@@ -1,173 +1,215 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>معمل الكيمياجي — مستر أحمد عبدالعال | كيمياء المرحلة الثانوية</title>
-<meta name="description" content="معمل الكيمياجي لمستر أحمد عبدالعال: كيمياء أولى وتانية وThird Secondary عام وأزهر — الجدول الدوري هو المنهج، وكل عنصر بيفتح سلسلة الدرس لحد الامتحان.">
+<title>Ahmed Abdelal — Chemistry · The Chemistry Lab</title>
+<meta name="description" content="A sample platform for Mr Ahmed Abdelal: secondary-school chemistry, from first principles to the last exam question. Chapters as a periodic table, lessons as a reaction chain.">
 <link rel="icon" href="assets/face.jpg">
-<link rel="stylesheet" href="assets/style.css?v=3">
-<link rel="stylesheet" href="assets/lab.css?v=3">
+<link rel="stylesheet" href="assets/ds.css?v=1">
 </head>
-<body id="top">
+<body>
 
-<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية لمستر أحمد عبدالعال، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
+<div class="demo" style="background:var(--deep);color:var(--on-dark-2);font-size:var(--t-13);text-align:center;padding:8px 16px">Demo build by <b style="color:#E9B26A;font-weight:600">Edukova</b> — a sample page for Mr Ahmed Abdelal, made to show the idea. Not published in his name.</div>
 
-<header class="labhead">
-  <div class="in">
-    <a class="id" href="index.html">
-      <i aria-hidden="true"></i>
-      <span><b>معمل الكيمياجي</b><span>مستر أحمد عبدالعال · كيمياء ثانوية</span></span>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="dot">Aa</span>
+      <span>Ahmed Abdelal<small>The Chemistry Lab · secondary school</small></span>
     </a>
-    <div class="tl">
-      <a href="#table">الجدول</a>
-      <a href="lesson.html">محاضرة</a>
-      <a href="exam.html">امتحان</a>
-      <a href="teacher.html">لوحة المدرس</a>
-    </div>
-    <a class="btn btn-orange" href="login.html">دخول الطلبة</a>
+    <nav class="nav">
+      <a href="#table">Curriculum</a>
+      <a href="#method">Method</a>
+      <a href="#exam">Exam</a>
+      <a href="#teacher">Teacher</a>
+    </nav>
+    <a class="btn btn-primary" href="login.html">Student sign-in</a>
   </div>
 </header>
 
-<section class="bench">
-  <div class="g" aria-hidden="true"></div>
-  <div class="bench-in">
-    <div class="bench-txt">
-      <span class="bench-lab">Lab bench · كيمياء ثانوية</span>
-      <h1>الكيمياء <em>من الصفر</em>،<br>لحد آخر سؤال في الامتحان.</h1>
-      <p>أنا مستر أحمد عبدالعال. الشرح بيبدأ من أساسيات المادة، وبيمشي معاك درس درس وباب باب لحد تريكات الدرس وحل أسئلة امتحانات الأعوام السابقة.</p>
-      <div class="bench-cta">
-        <a class="btn btn-orange" href="#table">افتح الجدول</a>
-        <a class="btn btn-on-dark" href="lesson.html">شوف محاضرة نموذجية</a>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="micro">Chemistry · First, Second &amp; Third Secondary</span>
+      <h1>Chemistry from first principles,<br>to the <em>last question</em> in the exam.</h1>
+      <p>I teach chemistry from the ground up — one lesson at a time, one chapter at a time, until the tricks of the lesson and the past-paper questions are yours.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#table">Open the curriculum</a>
+        <a class="btn btn-ghost" href="lesson.html">See a sample lesson</a>
       </div>
     </div>
-    <div class="bench-fig">
-      <span class="gshadow" aria-hidden="true"></span>
-      <img src="assets/portrait.png" alt="مستر أحمد عبدالعال">
-      <span class="tag">الكيمياجي · كيمياء ثانوية</span>
+    <div class="hero-fig">
+      <span class="halo" aria-hidden="true"></span>
+      <span class="ground" aria-hidden="true"></span>
+      <img src="assets/portrait.png" alt="Mr Ahmed Abdelal">
+      <span class="tag">The Chemistry Lab</span>
     </div>
   </div>
-  <div class="ticker">
-    <div class="row" aria-hidden="true">
-      <span>H₂SO₄</span><span>mol/L</span><span>Fe³⁺</span><span>NaCl</span><span>pH</span><span>تفاعل طارد</span><span>عدد تأكسد</span><span>Kc</span><span>ترسيب</span><span>محلول قياسي</span>
+  <div class="wrap">
+    <div class="hero-stats">
+      <div><b class="num">3</b><span>Secondary years — first to third</span></div>
+      <div><b>General &amp; Azhar</b><span>Same curriculum, both tracks</span></div>
+      <div><b class="num">10+</b><span>Years teaching chemistry</span></div>
     </div>
   </div>
 </section>
 
-<section class="ptab" id="table">
-  <div class="ptab-h">
-    <h2>المنهج كجدول دوري</h2>
-    <span>كل موضوع عنصر — دوس على العنصر يفتح سلسلته</span>
-    <div class="key"><span><i style="background:var(--teal)"></i>First</span><span><i style="background:var(--orange)"></i>Second</span><span><i style="background:#7C5CFF"></i>Third</span></div>
-  </div>
-  <div class="ptab-grid" id="ptab">
-    <button class="el2 g1" data-el="asas"><b>01</b><u>أس</u><span>الأساسيات من الصفر</span></button>
-    <button class="el2 g1" data-el="khas"><b>02</b><u>خص</u><span>الخواص الجمعية للمحلول</span></button>
-    <button class="el2 g2" data-el="tark"><b>03</b><u>تر</u><span>التركيز المولاري</span></button>
-    <button class="el2 g2" data-el="mas"><b>04</b><u>مس</u><span>مسائل المحاليل</span></button>
-    <button class="el2 g2" data-el="mst"><b>05</b><u>مست</u><span>قاعدة المستطيل</span></button>
-    <button class="el2 g3" data-el="tahlil"><b>06</b><u>تح</u><span>الباب الثاني: التحليل الكيميائي</span></button>
-    <button class="el2 g3" data-el="hadid"><b>07</b><u>حد</u><span>الدرس الثالث: الحديد</span></button>
-    <button class="el2 g3" data-el="kashf"><b>08</b><u>كش</u><span>الكشف عن الأيونات</span></button>
-    <button class="el2 g3" data-el="sanat"><b>09</b><u>أم</u><span>امتحانات الأعوام السابقة</span></button>
-  </div>
-</section>
-
-<section class="chain" id="chain">
-  <div class="chain-top">
-    <span class="sym" id="ch-sym">خص</span>
-    <div>
-      <h2 id="ch-name">الخواص الجمعية للمحلول</h2>
-      <span class="meta" id="ch-meta">First Secondary · سلسلة الدرس</span>
+<section class="sec" id="table">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">The curriculum</span>
+      <h2>Every topic is an element.</h2>
+      <p>Pick an element and the lesson chain opens underneath it — from the first idea to the quiz at the end of the lesson.</p>
     </div>
-    <div class="go">
-      <a class="btn btn-teal" href="lesson.html" id="ch-lesson">افتح الدرس</a>
-      <a class="btn btn-line" href="exam.html" id="ch-exam">امتحان الدرس</a>
-    </div>
-  </div>
-  <div class="rxflow" id="rxflow"></div>
-</section>
 
-<section class="grades">
-  <div class="grades-in">
-    <div class="grade"><span class="g-n">01</span><div><b>First Secondary</b><p>الأساسيات وخواص المحاليل — من الصفر.</p></div><a href="course.html">افتح</a></div>
-    <div class="grade"><span class="g-n">02</span><div><b>Second Secondary — عام وأزهر</b><p>التركيز المولاري ومسائل المحاليل وقاعدة المستطيل.</p></div><a href="course.html">افتح</a></div>
-    <div class="grade"><span class="g-n">03</span><div><b>Third Secondary</b><p>التحليل الكيميائي، الحديد، الكشف عن الأيونات، وأسئلة الأعوام السابقة.</p></div><a href="course.html">افتح</a></div>
-  </div>
-</section>
-
-<section class="log" id="method">
-  <div class="log-h">
-    <h2>دفتر المعمل — إزاي الدرس بيتعمل</h2>
-    <span>نفس الترتيب مع كل درس</span>
-  </div>
-  <div class="log-row"><span class="t">الخطوة ٠١</span><div><b>الشرح من الأساس</b><p>المفهوم الأول، وبعده المعادلة — من غير ما نفترض إن حد فاهم حاجة قبل كده.</p></div><span class="tag">شرح</span></div>
-  <div class="log-row"><span class="t">الخطوة ٠٢</span><div><b>الحل معاك سؤال سؤال</b><p>مسائل الدرس وتريكات الحل اللي بتوفر وقت الامتحان.</p></div><span class="tag">حل</span></div>
-  <div class="log-row"><span class="t">الخطوة ٠٣</span><div><b>الملزمة تنزل مع الدرس</b><p>ملف المحاضرة بيفضل محفوظ في حساب الطالب.</p></div><span class="tag">ملزمة</span></div>
-  <div class="log-row"><span class="t">الخطوة ٠٤</span><div><b>كويز على الدرس</b><p>بيتصحح فورًا، والطالب بيراجع غلطه قبل ما يعدّي.</p></div><span class="tag">كويز</span></div>
-  <div class="log-row"><span class="t">الخطوة ٠٥</span><div><b>امتحان الباب</b><p>النتيجة بتظهر للطالب وولي الأمر زي ما هي.</p></div><span class="tag">امتحان</span></div>
-</section>
-
-<section class="titr" id="exam">
-  <div class="titr-in">
-    <div class="titr-l">
-      <h2>امتحان على التحليل الكيميائي</h2>
-      <p>أسئلة على الكشف عن الأيونات وأعداد التأكسد: اختيار من متعدد، بتتصحح فورًا، ومع كل سؤال الإجابة الصح والسبب بعد التسليم.</p>
-      <div class="cta">
-        <a class="btn btn-teal" href="exam.html">ابدأ الامتحان</a>
-        <a class="btn btn-line" href="lesson.html">شوف محاضرة نموذجية</a>
+    <div class="table-block">
+      <div class="legend">
+        <span><i style="background:var(--primary)"></i>First Secondary</span>
+        <span><i style="background:var(--accent)"></i>Second Secondary</span>
+        <span><i style="background:var(--ink)"></i>Third Secondary</span>
       </div>
-    </div>
-    <div class="titr-r">
-      <div class="tube"><i></i><span>٦ أسئلة على الباب</span></div>
-      <div class="tube d"><i></i><span>١٥ دقيقة — مؤقت شغال</span></div>
-      <div class="tube c"><i></i><span>تصحيح فوري + سبب الإجابة</span></div>
-      <div class="tube"><i></i><span>إعادة المحاولة بعد النتيجة</span></div>
-    </div>
-  </div>
-</section>
 
-<section class="cab" id="teacher">
-  <div class="cab-in">
-    <div class="cab-h">
-      <h2>خزانة المدرس</h2>
-      <p>الامتحان بيتعمل من الدروس اللي شرحتها: اختار الدرس، ولّد الأسئلة، عدّل، وانشر.</p>
-      <a class="btn btn-orange go" href="teacher.html">افتح لوحة المدرس</a>
-    </div>
-    <div class="drawers">
-      <div class="drawer"><b>DRAWER 01</b><h3>دروس الباب</h3><p>التحليل الكيميائي — الحديد — الكشف عن الأيونات.</p></div>
-      <div class="drawer"><b>DRAWER 02</b><h3>توليد الأسئلة</h3><p>الأسئلة بتتولّد من محتوى الدرس نفسه، مش من بنك جاهز.</p></div>
-      <div class="drawer"><b>DRAWER 03</b><h3>مراجعة وتعديل</h3><p>تعدّل صياغة السؤال والاختيارات قبل النشر.</p></div>
-      <div class="drawer"><b>DRAWER 04</b><h3>النشر للطلبة</h3><p>الامتحان يظهر للطلبة على طول، والنتائج ترجعلك.</p></div>
-    </div>
-  </div>
-</section>
-
-<footer class="sf" id="site-footer">
-  <div class="sf-wrap">
-    <div class="sf-grid">
-      <div class="sf-left">
-        <div class="sf-id"><span class="sf-face"><img src="assets/face.jpg" alt="مستر أحمد عبدالعال"></span><span class="sf-nm"><b>مستر أحمد عبدالعال</b><span>كيمياء · المرحلة الثانوية · منصة الكيمياجي</span></span></div>
-        <div class="sf-credit">
-          <div class="sf-powered">Powered by <a href="https://edukova-ten.vercel.app" target="_blank" rel="noopener"><img src="assets/edukova.png" alt="">Edukova</a></div>
-          <div class="sf-built">Built by <a href="https://mariamnabilawad.vercel.app/" target="_blank" rel="noopener">Mariam Nabil Awad <span aria-hidden="true">↗</span></a></div>
+      <div class="ptable" role="tablist" aria-label="Chemistry curriculum">
+        <div class="prow">
+          <div class="prow-label"><b>Period 01</b><span>First Secondary</span></div>
+          <div class="tile-wrap">
+            <button class="tile" role="tab" data-el="fd" style="--bar:var(--primary)"><span class="go">→</span><span class="sym">Fd</span><span class="nm">Foundations of chemistry</span></button>
+            <button class="tile" role="tab" data-el="cl" style="--bar:var(--primary)"><span class="go">→</span><span class="sym">Cl</span><span class="nm">Colligative properties</span></button>
+          </div>
         </div>
-        <div class="sf-follow"><span class="sf-flabel">تابعه على</span><div class="sf-icos"><a class="sf-ico" href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener" aria-label="فيسبوك" title="فيسبوك"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5h3V5h-3a3.8 3.8 0 0 0-3.8 3.8v2.4H8v3.4h2.7V21h3.5v-6.4h3l.6-3.4h-3.6V9.1c0-.4.2-.6.8-.6z" fill="currentColor" stroke="none"/></svg></a><a class="sf-ico" href="tel:01148667935" aria-label="هاتف" title="هاتف"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></svg></a></div></div>
-        <div class="sf-support">
-          <b class="sf-stitle">تواصل مع مستر أحمد</b>
-          <div class="sf-srow"><span class="sf-sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></svg></span><span class="sf-stext"><span class="sf-slabel">هاتف / واتساب</span><a class="sf-svalue" href="tel:01148667935">01148667935</a></span></div>
-          <div class="sf-srow"><span class="sf-sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 8.5h3V5h-3a3.8 3.8 0 0 0-3.8 3.8v2.4H8v3.4h2.7V21h3.5v-6.4h3l.6-3.4h-3.6V9.1c0-.4.2-.6.8-.6z" fill="currentColor" stroke="none"/></svg></span><span class="sf-stext"><span class="sf-slabel">فيسبوك</span><a class="sf-svalue" href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener">صفحة مستر أحمد عبدالعال</a></span></div>
+        <div class="prow">
+          <div class="prow-label"><b>Period 02</b><span>Second Secondary</span></div>
+          <div class="tile-wrap">
+            <button class="tile" role="tab" data-el="mc" style="--bar:var(--accent)"><span class="go">→</span><span class="sym">Mc</span><span class="nm">Molar concentration</span></button>
+            <button class="tile" role="tab" data-el="sv" style="--bar:var(--accent)"><span class="go">→</span><span class="sym">Sv</span><span class="nm">Solution problems</span></button>
+            <button class="tile" role="tab" data-el="rr" style="--bar:var(--accent)"><span class="go">→</span><span class="sym">Rr</span><span class="nm">The rectangle rule</span></button>
+          </div>
+        </div>
+        <div class="prow">
+          <div class="prow-label"><b>Period 03</b><span>Third Secondary</span></div>
+          <div class="tile-wrap">
+            <button class="tile" role="tab" data-el="qa" style="--bar:var(--ink)"><span class="go">→</span><span class="sym">Qa</span><span class="nm">Qualitative analysis</span></button>
+            <button class="tile" role="tab" data-el="fe" style="--bar:var(--ink)"><span class="go">→</span><span class="sym">Fe</span><span class="nm">Iron — lesson three</span></button>
+            <button class="tile" role="tab" data-el="io" style="--bar:var(--ink)"><span class="go">→</span><span class="sym">Io</span><span class="nm">Detecting ions</span></button>
+            <button class="tile" role="tab" data-el="pp" style="--bar:var(--ink)"><span class="go">→</span><span class="sym">Pp</span><span class="nm">Past papers</span></button>
+          </div>
         </div>
       </div>
-      <nav class="sf-right" aria-label="روابط المنصة">
-        <span class="sf-rtitle">المنصة</span>
-        <a class="sf-lrow" href="course.html">الكورسات</a><a class="sf-lrow" href="lesson.html">محاضرة نموذجية</a><a class="sf-lrow" href="exam.html">الامتحان</a><a class="sf-lrow" href="login.html">تسجيل الدخول</a><a class="sf-lrow" href="privacy.html">سياسة الخصوصية</a><a class="sf-lrow" href="terms.html">الشروط والأحكام</a>
+
+      <div class="detail" id="detail" aria-live="polite">
+        <div class="detail-top">
+          <span class="detail-sym" id="d-sym">Fe</span>
+          <div>
+            <h3 id="d-name">Iron — lesson three</h3>
+            <span class="meta" id="d-meta">Third Secondary · chapter two, lesson three</span>
+          </div>
+          <div class="detail-actions">
+            <a class="btn btn-primary" id="d-lesson" href="lesson.html">Open the lesson</a>
+            <a class="btn btn-ghost" id="d-exam" href="exam.html">Lesson exam</a>
+          </div>
+        </div>
+        <div class="chain" id="d-chain"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight" id="method" style="background:var(--surface);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">The method</span>
+      <h2>One lesson, five moves.</h2>
+      <p>The same five moves on every topic — so nothing is left to chance between one lesson and the next.</p>
+    </div>
+    <div class="rail reveal">
+      <div><span class="micro">01</span><b>Explain</b><span>From the first idea, never assuming anything is already known.</span></div>
+      <div><span class="micro">02</span><b>Solve</b><span>The lesson's problems, worked through question by question.</span></div>
+      <div><span class="micro">03</span><b>Handout</b><span>The lesson sheet, saved to the student's account.</span></div>
+      <div><span class="micro">04</span><b>Quiz</b><span>Marked instantly, so the mistake is found before moving on.</span></div>
+      <div><span class="micro">05</span><b>Exam</b><span>The chapter exam, with the result shown to student and parent.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="exam">
+  <div class="wrap">
+    <div class="exam reveal">
+      <div class="exam-copy">
+        <span class="micro">Chapter two · exam</span>
+        <h2>Qualitative analysis</h2>
+        <p>Ion detection and oxidation numbers. Multiple choice, marked on submit, with the right answer and the reason beside every question.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="exam.html">Start the exam</a>
+          <a class="btn btn-ghost" href="lesson.html">Sample lesson</a>
+        </div>
+      </div>
+      <div class="exam-side">
+        <div class="rowline"><div><span class="k">Questions</span><div class="bar"><i style="width:100%"></i></div></div><b class="num">6</b></div>
+        <div class="rowline"><div><span class="k">Time limit</span><div class="bar"><i style="width:62%"></i></div></div><b class="num">15 min</b></div>
+        <div class="rowline"><div><span class="k">Marked on submit</span><div class="bar"><i style="width:88%"></i></div></div><b>Instant</b></div>
+        <div class="rowline"><div><span class="k">Retake</span><div class="bar"><i style="width:40%"></i></div></div><b>Allowed</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tight" id="teacher">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="micro">Teacher side</span>
+      <h2>The exam is built from the lessons you taught.</h2>
+      <p>Pick the lesson, generate the questions from its content, edit what you want, publish. The exam is live for students straight away.</p>
+    </div>
+    <div class="panel reveal">
+      <div class="panel-bar"><i></i><i></i><i></i><span>The Chemistry Lab · teacher</span></div>
+      <div class="panel-body">
+        <nav class="panel-rail">
+          <a class="on" href="teacher.html">New exam</a>
+          <a href="teacher.html">Chapter one</a>
+          <a href="teacher.html">Chapter two</a>
+          <a href="teacher.html">Published exams</a>
+          <a href="teacher.html">Student results</a>
+        </nav>
+        <div class="panel-main">
+          <div class="p-row"><span>Iron — oxidation numbers</span><span class="badge">Easy</span></div>
+          <div class="p-row"><span>Detecting Fe²⁺ and Fe³⁺</span><span class="badge">Medium</span></div>
+          <div class="p-row"><span>Molar concentration — problem</span><span class="badge">Medium</span></div>
+          <div class="p-row"><span>Past-paper question</span><span class="badge">Exam</span></div>
+          <div style="display:flex;gap:12px;margin-top:var(--s-5);flex-wrap:wrap">
+            <a class="btn btn-dark" href="teacher.html">Open the teacher screen</a>
+            <a class="btn btn-ghost" href="exam.html">See a finished exam</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-in">
+      <div>
+        <div class="ft-id">
+          <span class="ft-face"><img src="assets/face.jpg" alt="Mr Ahmed Abdelal"></span>
+          <span class="ft-nm"><b>Mr Ahmed Abdelal</b><span>Chemistry · secondary school · The Chemistry Lab</span></span>
+        </div>
+        <div class="ft-credit">
+          <span>Powered by <a href="https://edukova-ten.vercel.app" target="_blank" rel="noopener"><img src="assets/edukova.png" alt="">Edukova</a></span>
+          <span>Built by <a href="https://mariamnabilawad.vercel.app/" target="_blank" rel="noopener">Mariam Nabil Awad ↗</a></span>
+        </div>
+      </div>
+      <nav class="ft-links">
+        <a href="course.html">Courses</a><a href="lesson.html">Sample lesson</a>
+        <a href="exam.html">Exam</a><a href="teacher.html">Teacher screen</a>
+        <a href="login.html">Sign in</a><a href="tel:01148667935">01148667935</a>
+        <a href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener">Facebook</a><a href="privacy.html">Privacy</a>
       </nav>
     </div>
-    <div class="sf-legal">© 2026 منصة الكيمياجي — مستر أحمد عبدالعال. كل الحقوق محفوظة.<a class="sf-top" href="#top">لأعلى الصفحة ↑</a></div>
+    <div class="ft-legal"><span>© 2026 The Chemistry Lab — Mr Ahmed Abdelal.</span><a href="#top">Back to top ↑</a></div>
   </div>
 </footer>
 
-<script src="assets/lab.js"></script>
+<script src="assets/ds.js"></script>
 </body>
 </html>
