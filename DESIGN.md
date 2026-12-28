@@ -103,18 +103,27 @@ of defect twice. Each one is checked by looking at the rendered page, not by rea
 
 The report to Mariam names which of the seven were checked.
 
-## 9. Structure — the table is the page
+## 9. Structure — the platform ordering (current, since 21:22:38)
 
-The chemistry platform does not put the curriculum in a section below a hero. The periodic
-grid **is** the first screen: three full-bleed period rows of two, three and four elements,
-edge to edge, symbols set at 50–108px so they read as structure rather than decoration.
+Superseded: the earlier "table is the page" build (commit cada299) was rejected as ordinary
+and not reading as a platform. The page now follows the lrnflix product ordering, with the
+subject's own idea living inside it rather than replacing it:
 
-Selecting an element does not jump to another page or a section below. The panel unfolds
-directly under the row that holds the element (`grid-template-rows: 0fr → 1fr`, 520ms), and
-the lesson, the steps, the exam and the teacher screen are stages *inside* that panel — they
-switch in place, each block staggering in at 70ms. Moving the selection to another period
-collapses the panel, re-inserts it under the new row and unfolds it again, so the page never
-grows into a stack of sections.
+1. hero — his name and the promise in one line, portrait cut out on the deep green, ghost element symbol behind
+2. stats strip directly under the hero — four numbers from the real curriculum
+3. six feature tiles — what the platform does, numbered 01–06, hairline grid
+4. teacher block — portrait, three facts, the branches and the city
+5. one line of his own words, with an honest caption saying where the line comes from
+6. support block — his real number and WhatsApp, in a tinted band
+7. "choose your grade" — four large cards, each with its own period-row artwork
+8. free lessons — thumbnail, title, a Free badge and a button per row
+
+The periodic table survives as the chemistry idea inside that structure: the period rows are
+the grade and lesson artwork, and element symbols carry the subject without a decorative table.
 
 Craft references (not arrangement): uidiscovery.com/websites/education, land-book.com,
-a1.gallery. The arrangement is the subject's own: the table.
+a1.gallery. Arrangement is the product ordering; the subject supplies the visual language.
+
+Rules that bit on this build: Arabic-Indic numerals followed by "+" flip in RTL (write
+"أكثر من ١٠" instead); an Arabic hashtag renders with "#" on the right only when the line
+keeps RTL; a nested `<span>` inside `.facts` picks up the block-level span rule and breaks the row.
