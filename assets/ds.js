@@ -1,59 +1,50 @@
-/* Curriculum table → lesson chain. English copy, design-system tokens only. */
+/* المنهج كعناصر ← سلسلة الدرس. نسخة عربية، والرموز لاتينية. */
 const TOPICS = {
-  fd:{sym:'Fd',name:'Foundations of chemistry',meta:'First Secondary · period one',
-    steps:[
-      {t:'What chemistry studies',d:'Matter, change and what actually happens inside a reaction.',tag:'Explain'},
-      {t:'Reading an equation',d:'Balance a chemical equation before touching any calculation.',tag:'Skill'},
-      {t:'Symbols and valency',d:'Symbols, formulas and valency — the base every later chapter stands on.',tag:'Explain'},
-      {t:'Level check',d:'A short quiz that shows where the student stands before we go on.',tag:'Quiz'}]},
-  cl:{sym:'Cl',name:'Colligative properties',meta:'First Secondary · period one',
-    steps:[
-      {t:'Solution and solvent',d:'What a solution is, and which part is the solvent.',tag:'Explain'},
-      {t:'The properties',d:'The properties that depend on the number of particles, not their kind.',tag:'Explain'},
-      {t:'Worked problems',d:'Numbers applied to the colligative properties.',tag:'Solve'},
-      {t:'Lesson quiz',d:'Questions on the lesson, marked on the spot.',tag:'Quiz'}]},
-  mc:{sym:'Mc',name:'Molar concentration',meta:'Second Secondary · general and Azhar',
-    steps:[
-      {t:'Moles and mass',d:'From moles to grams and back — one step at a time.',tag:'Explain'},
-      {t:'The concentration law',d:'The law itself, and how it applies to any solution.',tag:'Explain'},
-      {t:'Concentration problems',d:'The problems that repeat in the exam, worked in full.',tag:'Solve'},
-      {t:'Lesson exam',d:'A short exam on molar concentration.',tag:'Exam'}]},
-  sv:{sym:'Sv',name:'Solution problems',meta:'Second Secondary · period two',
-    steps:[
-      {t:'Sort the problem',d:'Classify the problem before solving it, so you know where to start.',tag:'Explain'},
-      {t:'Dilution and mixing',d:'Diluting a solution, and mixing two solutions of different strength.',tag:'Explain'},
-      {t:'Step by step',d:'Each problem solved in front of you, line by line.',tag:'Solve'},
-      {t:'Practice set',d:'Practice built in the shape of the exam questions.',tag:'Practice'}]},
-  rr:{sym:'Rr',name:'The rectangle rule',meta:'Second Secondary · period two',
-    steps:[
-      {t:'The idea',d:'The rule that saves real time on mixing problems.',tag:'Trick'},
-      {t:'Apply it',d:'Applied to problems taken from past papers.',tag:'Solve'},
-      {t:'Two ways',d:'The same problem by both methods, so the saving is visible.',tag:'Practice'},
-      {t:'Quiz',d:'A quiz on the rule and where it stops working.',tag:'Quiz'}]},
-  qa:{sym:'Qa',name:'Qualitative analysis',meta:'Third Secondary · chapter two',
-    steps:[
-      {t:'The whole chapter',d:'The chapter explained in order, from the first page to the last.',tag:'Explain'},
-      {t:'Detecting radicals',d:'Acid and base radicals, and the reactions that identify them.',tag:'Explain'},
-      {t:'Chapter questions',d:'The chapter questions and problems, one by one.',tag:'Solve'},
-      {t:'Chapter exam',d:'A full exam on the chapter, with the result straight away.',tag:'Exam'}]},
-  fe:{sym:'Fe',name:'Iron — lesson three',meta:'Third Secondary · chapter two, lesson three',
-    steps:[
-      {t:'Oxidation numbers',d:'Ferrous and ferric, and the oxidation numbers behind them.',tag:'Explain'},
-      {t:'Telling them apart',d:'The reagent that separates Fe²⁺ from Fe³⁺ by colour.',tag:'Explain'},
-      {t:'Lesson tricks',d:'The tricks that make the difference in the exam.',tag:'Trick'},
-      {t:'Past-paper questions',d:'Past-paper questions on this lesson, from the exam book.',tag:'Exam'}]},
-  io:{sym:'Io',name:'Detecting ions',meta:'Third Secondary · practice',
-    steps:[
-      {t:'The reagent table',d:'Every ion, its reagent and its colour — in one table.',tag:'Reference'},
-      {t:'Unknown solution',d:'How to identify the ion in a solution you have never seen.',tag:'Explain'},
-      {t:'Detection practice',d:'Practice on detection questions in exam form.',tag:'Practice'},
-      {t:'Quiz',d:'A quiz on reagents and colours.',tag:'Quiz'}]},
-  pp:{sym:'Pp',name:'Past papers',meta:'Third Secondary · exam practice',
-    steps:[
-      {t:'The question bank',d:'Past-paper questions sorted by lesson.',tag:'Reference'},
-      {t:'A full paper',d:'A complete past paper solved in front of you, against the clock.',tag:'Solve'},
-      {t:'Timing',d:'How to spend the exam time across the paper.',tag:'Trick'},
-      {t:'Mock exam',d:'A timed mock with an instant result.',tag:'Exam'}]}
+  fd:{sym:'Fd',name:'أساسيات الكيمياء',meta:'أولى ثانوي · الدورة الأولى',steps:[
+    {t:'الكيمياء بتدرس إيه',d:'المادة والتغير، وإيه اللي بيحصل جوّه التفاعل.',tag:'شرح'},
+    {t:'قراءة المعادلة',d:'وزّن المعادلة قبل أي حساب.',tag:'مهارة'},
+    {t:'الرموز والتكافؤ',d:'الرموز والصيغ والتكافؤ — أساس كل فصل جاي.',tag:'شرح'},
+    {t:'اختبار المستوى',d:'كويز قصير يبيّن الطالب واقف فين.',tag:'كويز'}]},
+  cl:{sym:'Cl',name:'الخواص الجمعية',meta:'أولى ثانوي · الدورة الأولى',steps:[
+    {t:'المحلول والمذيب',d:'إيه المحلول، ومين المذيب.',tag:'شرح'},
+    {t:'الخواص نفسها',d:'خواص بتعتمد على عدد الجزيئات مش نوعها.',tag:'شرح'},
+    {t:'مسائل محلولة',d:'أرقام على الخواص، خطوة بخطوة.',tag:'حل'},
+    {t:'كويز الدرس',d:'أسئلة على الدرس، بتتصحح فورًا.',tag:'كويز'}]},
+  mc:{sym:'Mc',name:'التركيز المولاري',meta:'تانية ثانوي · عام وأزهر',steps:[
+    {t:'المول والكتلة',d:'من المول للجرام والعكس.',tag:'شرح'},
+    {t:'قانون التركيز',d:'القانون، وطريقة تطبيقه على أي محلول.',tag:'شرح'},
+    {t:'مسائل التركيز',d:'المسائل اللي بتتكرر في الامتحان، محلولة كاملة.',tag:'حل'},
+    {t:'امتحان الدرس',d:'امتحان قصير على التركيز المولاري.',tag:'امتحان'}]},
+  sv:{sym:'Sv',name:'مسائل المحاليل',meta:'تانية ثانوي · الدورة الثانية',steps:[
+    {t:'صنّف المسألة',d:'حدّد نوع المسألة قبل ما تبدأ.',tag:'شرح'},
+    {t:'التخفيف والخلط',d:'تخفيف محلول، وخلط محلولين بتركيزين.',tag:'شرح'},
+    {t:'خطوة بخطوة',d:'كل مسألة محلولة قدامك، سطر بسطر.',tag:'حل'},
+    {t:'تدريب',d:'تدريب على شكل أسئلة الامتحان.',tag:'تدريب'}]},
+  rr:{sym:'Rr',name:'قاعدة المستطيل',meta:'تانية ثانوي · الدورة الثانية',steps:[
+    {t:'الفكرة',d:'القاعدة اللي بتوفر وقت في مسائل الخلط.',tag:'فكرة'},
+    {t:'طبّقها',d:'على مسائل من امتحانات سابقة.',tag:'حل'},
+    {t:'طريقتين',d:'نفس المسألة بالطريقتين، عشان تشوف التوفير.',tag:'تدريب'},
+    {t:'كويز',d:'كويز على القاعدة وفين بتتوقف.',tag:'كويز'}]},
+  qa:{sym:'Qa',name:'التحليل النوعي',meta:'تالتة ثانوي · الفصل الثاني',steps:[
+    {t:'الفصل كله',d:'الفصل مشروح بالترتيب، من أول صفحة لآخرها.',tag:'شرح'},
+    {t:'الكشف عن الشقوق',d:'الشقوق الحامضية والقاعدية، والتفاعلات اللي تعرّفها.',tag:'شرح'},
+    {t:'أسئلة الفصل',d:'أسئلة الفصل ومسائله، واحدة واحدة.',tag:'حل'},
+    {t:'امتحان الفصل',d:'امتحان كامل على الفصل، والنتيجة على طول.',tag:'امتحان'}]},
+  fe:{sym:'Fe',name:'الحديد — الدرس الثالث',meta:'تالتة ثانوي · الفصل الثاني، الدرس الثالث',steps:[
+    {t:'أعداد التأكسد',d:'حديدي وحديديك، وأعداد التأكسد وراها.',tag:'شرح'},
+    {t:'التمييز بينهم',d:'الكاشف اللي بيفرّق بين <bdi>Fe²⁺</bdi> و<bdi>Fe³⁺</bdi> باللون.',tag:'شرح'},
+    {t:'أفكار الدرس',d:'الأفكار اللي بتفرق في الامتحان.',tag:'فكرة'},
+    {t:'أسئلة امتحانات',d:'أسئلة على الدرس من كتاب الامتحانات.',tag:'امتحان'}]},
+  io:{sym:'Io',name:'الكشف عن الأيونات',meta:'تالتة ثانوي · تدريب',steps:[
+    {t:'جدول الكواشف',d:'كل أيون وكاشفه ولونه في جدول واحد.',tag:'مرجع'},
+    {t:'محلول مجهول',d:'إزاي تعرف الأيون في محلول شوفته أول مرة.',tag:'شرح'},
+    {t:'تدريب الكشف',d:'تدريب على أسئلة الكشف بشكل الامتحان.',tag:'تدريب'},
+    {t:'كويز',d:'كويز على الكواشف والألوان.',tag:'كويز'}]},
+  pp:{sym:'Pp',name:'امتحانات سابقة',meta:'تالتة ثانوي · تدريب الامتحان',steps:[
+    {t:'بنك الأسئلة',d:'أسئلة امتحانات سابقة مرتبة بالدروس.',tag:'مرجع'},
+    {t:'امتحان كامل',d:'امتحان سابق محلول قدامك، على الوقت.',tag:'حل'},
+    {t:'إدارة الوقت',d:'إزاي تقسّم وقت الامتحان على الورقة.',tag:'فكرة'},
+    {t:'امتحان تجريبي',d:'تجريبي على الوقت، ونتيجة فورية.',tag:'امتحان'}]}
 };
 
 const detail = document.getElementById('detail');
@@ -62,6 +53,7 @@ const chain  = document.getElementById('d-chain');
 function render(key){
   const d = TOPICS[key]; if(!d) return;
   detail.style.opacity = 0;
+  detail.style.transform = 'translateY(10px)';
   setTimeout(()=>{
     document.getElementById('d-sym').textContent = d.sym;
     document.getElementById('d-name').textContent = d.name;
@@ -69,29 +61,43 @@ function render(key){
     document.getElementById('d-lesson').href = 'lesson.html';
     document.getElementById('d-exam').href = 'exam.html';
     chain.innerHTML = d.steps.map((s,i)=>`
-      <div class="step">
+      <div class="step anim2">
         <span class="n">0${i+1}</span>
         <h4>${s.t}</h4>
         <p>${s.d}</p>
         <span class="tag">${s.tag}</span>
       </div>`).join('');
+    [...chain.children].forEach((c,i)=>{ c.style.transitionDelay = (i*60)+'ms'; });
     detail.style.opacity = 1;
-  }, 160);
+    detail.style.transform = 'none';
+    requestAnimationFrame(()=>{ [...chain.children].forEach(c=>{ c.classList.add('in'); settle(c); }); });
+  }, 220);
   document.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-selected', String(t.dataset.el===key)));
 }
 
 document.querySelectorAll('.tile').forEach(t=>{
   t.addEventListener('click', ()=>{
     render(t.dataset.el);
-    const top = document.getElementById('detail').getBoundingClientRect().top + window.scrollY - 96;
+    const top = detail.getBoundingClientRect().top + window.scrollY - 96;
     window.scrollTo({top, behavior:'smooth'});
   });
 });
 
 render('fe');
 
-/* reveal */
+/* دخول متتابع عند التمرير */
+/* بعد الدخول نشيل كلاس الحركة، عشان الـ hover يشتغل */
+function settle(el){
+  setTimeout(()=>{
+    el.classList.remove('anim','anim2','in');
+    el.style.transitionDelay = '';
+  }, 900);
+}
 const io = new IntersectionObserver(es=>{
-  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); settle(e.target); io.unobserve(e.target); } });
 },{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+document.querySelectorAll('.anim').forEach(el=>{
+  const sibs = [...el.parentElement.children].filter(c=>c.classList.contains('anim'));
+  el.style.transitionDelay = (sibs.indexOf(el)*60)+'ms';
+  io.observe(el);
+});

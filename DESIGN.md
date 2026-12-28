@@ -85,3 +85,20 @@ logic, not copied from it: the chemistry skeleton, the type and the colour are o
 
 Focus ring 2px `--color-primary`, offset 2px. Targets ≥ 44px. Body ≥ 4.5:1. Selection is
 fill **and** colour, never colour alone.
+
+## 8. Pre-send checklist — hard gate
+
+Nothing goes to Mariam until all seven pass. She should never have to catch the same class
+of defect twice. Each one is checked by looking at the rendered page, not by reading code.
+
+| # | Rule | How it is verified |
+|---|---|---|
+| 1 | Copy is Arabic, RTL. Element symbols stay Latin. | `lang="ar" dir="rtl"` on `<html>`; every Latin symbol sits in its own `direction:ltr` box; the Arabic reads right to left with no broken phrase order. |
+| 2 | Teacher photo cut out cleanly, no frame or box, nothing sliced off. | Cut on transparency, displayed on white with no border, card or circle behind it. Head fully inside with margin above the hair and both ears whole. If the source is a bust, it is framed as a deliberate chest-up portrait with a faded lower edge — never a body that ends mid-air. |
+| 3 | Real motion: entrance, hover, transitions. | Staggered entrance on scroll and on load (60ms steps, 280ms fade-up, `cubic-bezier(.16,1,.3,1)`), selected-element swap transitions instead of snapping, hover lift plus shadow on every card and tile. Nothing loops. `prefers-reduced-motion` turns it all off. Verified by measuring computed opacity before and after a scroll. |
+| 4 | Each subject has its own structure, never one template recoloured. | Chemistry = periodic grid with period rows. Biology = branched track. History = timeline rail. Maths = difficulty ladder. Languages = level columns. A new subject means a new skeleton, not a new accent. |
+| 5 | Whitespace and large type; one accent colour, neutral everything else. | 112px desktop section spacing, 64px mobile. Display 36–72px. One primary accent, one neutral ramp, no second brand colour anywhere on the page. |
+| 6 | No tiny text, no low-contrast text, nothing pale-on-pale. | No text under 14px; every label ≥ 4.5:1 against its own background (ink-3 is `#5d6563`, not `#7c8481`). Nothing relies on a tint of the accent on white. |
+| 7 | Verified at 1280 and 390, and the screenshots are looked at. | Full-page render at both widths, then the hero, the grid, each section and the footer opened at native size and inspected. No clipped text, no overflow, no element that only works at one width. |
+
+The report to Mariam names which of the seven were checked.
