@@ -3,93 +3,120 @@
 One system, three subjects. The system is shared; the structure is not.
 Every page of every demo must be auditable against this file.
 
-## 1. Type
+## 1. Principle
 
-One family: **Inter** (400 / 500 / 600 / 700), `font-feature-settings:'tnum' 1,'cv11' 1`.
-No second display face. Hierarchy comes from size, weight and tracking, never from a new font.
-Base 16px. Scale is fixed — no ad-hoc sizes anywhere:
+Whitespace leads. Type carries the hierarchy. One accent colour, neutrals for everything
+else. Borders only where they separate content (hairlines), never to decorate. No shadows,
+no gradients, no rounded panels. If a rule in this file can be removed and the page still
+reads, remove it.
+
+## 2. Grid
+
+12 columns, one container. `.wrap` = max 1320px, gutter `--s-5` (48px) desktop, `--s-2`
+(16px) at 390. `.grid` = `repeat(12, minmax(0,1fr))`, gap `--s-3` (24px). Children take a
+span (`.c-3` … `.c-12`); nothing is placed by margin.
+
+- Desktop: hero copy 7 / portrait 5 · section head 6 / aside 6 · curriculum label 2 / table 10
+- ≤900px: the grid collapses to one column and every span resets. Layout is then decided by
+  section order, not by squeezing columns.
+- Content never sits wider than 8 of 12 columns. Full-bleed is reserved for a dark band and
+  for hairline rules.
+
+## 3. Type
+
+One family: **Inter** (400 / 500 / 600), `font-feature-settings:'tnum' 1,'cv11' 1`.
+No second face, no italics for emphasis, no letter-spaced lowercase. Hierarchy is size and
+space only. Base 16px.
 
 | token | rem | px | use |
 |---|---|---|---|
-| `--t-11` | .6875 | 11 | micro label, legend |
-| `--t-13` | .8125 | 13 | caption, meta |
-| `--t-15` | .9375 | 15 | body small, table cell |
-| `--t-17` | 1.0625 | 17 | body |
-| `--t-20` | 1.25 | 20 | lead, card title |
-| `--t-25` | 1.5625 | 25 | h3 / section sub |
-| `--t-32` | 2 | 32 | h2 / section head |
-| `--t-44` | 2.75 | 44 | h1 small screens |
-| `--t-60` | 3.75 | 60 | display |
+| `--t-12` | .75 | 12 | micro label, legend, meta |
+| `--t-14` | .875 | 14 | caption, table cell, small body |
+| `--t-16` | 1 | 16 | body |
+| `--t-18` | 1.125 | 18 | lead, list title |
+| `--t-22` | 1.375 | 22 | h3, panel title |
+| `--t-28` | 1.75 | 28 | h2 mobile, stat number |
+| `--t-36` | 2.25 | 36 | h2 |
+| `--t-48` | 3 | 48 | display small screens |
+| `--t-72` | 4.5 | 72 | display desktop |
 
-Line height: display 1.04, h2 1.12, h3 1.25, body 1.6, caption 1.45.
-Tracking: display −0.03em, h2 −0.02em, body 0, micro label +0.14em uppercase.
-Measure: 62ch max for body copy, 46ch for lead paragraphs.
+Hero display: `clamp(--t-48, 6.4vw, --t-72)`, weight 600, tracking −0.045em, line-height .98.
+h2: `--t-36`, weight 600, tracking −0.03em, line-height 1.06.
+h3: `--t-22`, weight 600, tracking −0.02em, line-height 1.2.
+Body: `--t-16`, line-height 1.65, colour `--ink-2`. Lead: `--t-18`, line-height 1.55.
+Micro label: `--t-12`, weight 500, tracking .08em, uppercase, `--ink-3`.
+Measure: 58ch body, 40ch lead. Never centre body copy.
 
-## 2. Space
+## 4. Space
 
-One base unit: **4px**. Every gap, padding and margin is a multiple of it, through tokens only:
+Base unit **8px**. Every gap, padding and margin is a token:
 
-`--s-1` 4 · `--s-2` 8 · `--s-3` 12 · `--s-4` 16 · `--s-5` 24 · `--s-6` 32 · `--s-7` 48 · `--s-8` 64 · `--s-9` 96 · `--s-10` 128
+`--s-1` 8 · `--s-2` 16 · `--s-3` 24 · `--s-4` 32 · `--s-5` 48 · `--s-6` 64 · `--s-7` 96 · `--s-8` 128 · `--s-9` 160
 
-Rhythm: section padding-block `--s-9` desktop / `--s-8` tablet / `--s-7` mobile.
-Gutter: `--s-5` desktop / `--s-4` mobile. Container max-width 1160px.
-Inside a section: head → content `--s-6`. Card padding `--s-5`. Stack gap `--s-4` / `--s-3` tight.
+Section padding-block: `--s-9` desktop, `--s-7` ≤900px, `--s-6` ≤560px. A dark band gets
+`--s-9` too. Head → content `--s-6`. Row padding `--s-3` block. Paragraph gap `--s-2`.
+No element sets a pixel value that is not a multiple of 8.
 
-## 3. Colour
+## 5. Colour
 
-One primary, one accent, a neutral ramp, and semantic roles. The accent is used on at most
-one element per screen. Nothing else gets a colour of its own.
+One accent, one neutral ramp, two darks. Nothing else.
 
-| role | token | value | on |
+| role | token | value | notes |
 |---|---|---|---|
-| ink | `--ink` | `#0B1512` | text on light |
-| ink-2 | `--ink-2` | `#3D4B47` | secondary text on light (AA 8.1:1 on `--surface`) |
-| ink-3 | `--ink-3` | `#5E6B67` | captions (AA 5.6:1 on `--surface`) |
-| surface | `--surface` | `#FFFFFF` | cards |
-| canvas | `--canvas` | `#F6F7F4` | page |
-| line | `--line` | `#E2E6E1` | hairlines |
-| primary | `--primary` | `#0E5A4A` | buttons, links (AA 7.4:1 on white) |
-| primary-ink | `--primary-ink` | `#0A4034` | hover |
-| accent | `--accent` | `#C4761A` | one highlight per screen (AA 4.6:1 on white) |
-| on-dark | `--on-dark` | `#F3F6F3` | text on `--deep` |
-| on-dark-2 | `--on-dark-2` | `#A9B6B1` | secondary text on `--deep` (AA 5.2:1) |
-| deep | `--deep` | `#0B2B25` | dark panels |
+| page | `--canvas` | `#FFFFFF` | the page is white; whitespace is the surface |
+| ink | `--ink` | `#101413` | headings, body on white |
+| ink-2 | `--ink-2` | `#4B5451` | body copy (AA 7.9:1) |
+| ink-3 | `--ink-3` | `#78807D` | meta, micro labels (AA 4.6:1) |
+| line | `--line` | `#E6E8E6` | hairline, 1px, the only border in the system |
+| line-2 | `--line-2` | `#D3D7D4` | hover hairline |
+| accent | `--accent` | `#0F5C4A` | the one accent (AA 7.2:1 on white) |
+| accent-ink | `--accent-ink` | `#0B4638` | accent hover |
+| band | `--band` | `#0D1211` | dark band (hero strip, footer) |
+| on-band | `--on-band` | `#F2F4F2` | text on band |
+| on-band-2 | `--on-band-2` | `#9BA5A1` | secondary on band (AA 5.1:1) |
 
-Contrast rules: body text ≥ 4.5:1 on its own background; large text ≥ 3:1; never text on an
-image; never a coloured background with body text unless the pair is listed above.
-Grade/group coding uses one neutral outline plus a 3px bar in a single hue from
-`--primary`, `--accent`, or `--ink` only — never three unrelated hues.
+Accent is allowed on: one filled button per view, the selected table cell, a 2px rule that
+marks a measured value, the focus ring, and one emphasised word in the display line. It is
+not allowed as a background for a large area, as a border colour, or as text on a band.
 
-## 4. Components
+## 6. Components
 
-Defined once in `assets/ds.css`, reused everywhere. A page may not invent a card, a heading
-style or a button.
+Defined once in `assets/ds.css`. A page may not invent a card, a heading style or a button.
 
-- **`.hdr`** — 64px, hairline bottom, wordmark + inline nav + one primary button.
-- **`.sec`** — section wrapper: `--s-9` block padding, `.wrap` container, optional `.sec-head`.
-- **`.sec-head`** — micro label + h2 + one-line sub, max 60ch, `--s-6` below.
-- **`.card`** — surface, 1px `--line`, radius 14, `--s-5` padding, no shadow at rest.
-- **`.tile`** — element tile: symbol (700, `--t-20`), name (`--t-13`), grade bar; selected state
-  inverts to `--deep`.
-- **`.btn`** — 44px tall, radius 10, `--t-15`/600; `.btn-primary` (primary fill), `.btn-ghost`
-  (1px line, ink text). One primary button per view.
-- **`.badge`** — `--t-11` uppercase, 1px line, radius 6.
-- **`.row`** — list row: leading index, title + meta, trailing action; hairline separators.
-- **`.stat`** — number `--t-32`, label `--t-13`, hairline left rule.
+- **`.hdr`** — 64px, hairline bottom, wordmark (name + one line of meta), inline nav, one
+  filled accent button.
+- **`.sec`** — block padding `--s-9`, `.wrap`, `.grid`. Optional `.sec-head` (micro + h2 +
+  one-line sub, `--s-6` below).
+- **`.ptable` / `.prow` / `.tile`** — the curriculum matrix. Cells are open space divided by
+  1px hairlines: each row has a hairline top, each cell a hairline left. No fill, no radius,
+  no shadow. A cell holds a symbol (`--t-36`, weight 600, tracking −0.03em) and a name
+  (`--t-14`, `--ink-2`) at the bottom. Selected cell = accent fill, white type. Empty cells
+  stay empty: the gaps are the periodic table.
+- **`.detail`** — hairline top, no box. Symbol `--t-36`, title `--t-22`, meta `--t-12`,
+  actions right. Chain = 4 columns split by hairlines.
+- **`.rail`** — numbered list of 5: index `--t-12` `--ink-3`, title `--t-18`, body `--t-14`,
+  separated by hairline top only.
+- **`.btn`** — 44px, radius 6px, `--t-14`/500, `padding-inline --s-3`. `.btn-accent` (fill,
+  white text), `.btn-line` (1px `--line`, ink text). One accent button per view.
+- **`.band`** — `--band` background, `--on-band` text, `--s-9` block padding.
+- **`.stat`** — number `--t-28`, label `--t-12` `--ink-3`, hairline top, no border elsewhere.
 
-## 5. Motion
+Radius exists only on controls (6px). Surfaces, panels and cells are square.
 
-Purpose only: confirm an action, or reveal content in reading order. Nothing loops.
+## 7. Motion
 
-- Duration: `--m-fast` 160ms, `--m-base` 320ms, `--m-slow` 520ms.
-- Easing: `--ease` `cubic-bezier(.2,.7,.2,1)`; no bounce, no elastic.
-- Hover: transform `translateY(-2px)` or colour change, 160ms.
-- Reveal on scroll: opacity 0→1 + `translateY(12px)`, 520ms, stagger 60ms, once.
-- Hero: one 520ms rise on the headline block; the portrait is static.
-- Selection change: 320ms cross-fade of the detail panel only.
-- `@media (prefers-reduced-motion: reduce)` — all transforms and reveals off.
+Restrained: motion confirms a change, it never performs.
 
-## 6. Accessibility
+- `--m-fast` 160ms (hover, colour), `--m-base` 320ms (content swap), `--ease`
+  `cubic-bezier(.2,.7,.2,1)`.
+- Hover = colour change only. No lift, no scale, no shadow.
+- Selecting a cell cross-fades the detail block, 320ms. Nothing else animates.
+- No scroll reveals, no entrance animations, no parallax, no looping anything.
+- `@media (prefers-reduced-motion: reduce)` — every transition off.
 
-Focus ring: 2px `--primary` offset 2px on every interactive element.
-Interactive targets ≥ 44px. Selected tile exposes `aria-selected`. Contrast per §3.
+## 8. Accessibility
+
+Focus ring 2px `--accent`, offset 2px, on every interactive element. Targets ≥ 44px.
+Selected cell exposes `aria-selected`. Contrast: body ≥ 4.5:1, large type ≥ 3:1, hairlines
+are decoration and never carry meaning alone. Selected state is colour **and** fill, never
+colour alone.
