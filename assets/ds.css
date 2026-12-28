@@ -84,6 +84,8 @@ p{margin:0}
 .prow-label b{display:block;font-size:var(--fs-micro);font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--color-ink-3)}
 .prow-label span{font-size:var(--fs-small);color:var(--color-ink-2)}
 .tile-wrap{grid-column:span 9;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tw-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tw-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 
 .tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:var(--sp-4);min-height:156px;padding:var(--sp-3);border-left:1px solid var(--color-line);text-align:left;border-radius:0;transition:background var(--m-hover) var(--ease),transform var(--m-hover) var(--ease),box-shadow var(--m-hover) var(--ease),border-radius var(--m-hover) var(--ease)}
 .tile .sym{font-size:var(--fs-h3);font-weight:600;letter-spacing:-.03em;line-height:1}
