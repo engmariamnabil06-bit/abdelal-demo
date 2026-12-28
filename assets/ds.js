@@ -1,4 +1,5 @@
-/* المنهج كعناصر ← سلسلة الدرس. نسخة عربية، والرموز لاتينية. */
+/* الجدول هو الصفحة: العنصر يفتح الدرس في مكانه. */
+
 const TOPICS = {
   fd:{sym:'Fd',name:'أساسيات الكيمياء',meta:'أولى ثانوي · الدورة الأولى',steps:[
     {t:'الكيمياء بتدرس إيه',d:'المادة والتغير، وإيه اللي بيحصل جوّه التفاعل.',tag:'شرح'},
@@ -47,57 +48,129 @@ const TOPICS = {
     {t:'امتحان تجريبي',d:'تجريبي على الوقت، ونتيجة فورية.',tag:'امتحان'}]}
 };
 
-const detail = document.getElementById('detail');
-const chain  = document.getElementById('d-chain');
+const METHOD = [
+  {t:'شرح',d:'من أول فكرة، من غير ما نفترض إن حاجة متعروفة.'},
+  {t:'حل',d:'مسائل الدرس، سؤال ورا سؤال.'},
+  {t:'ملزمة',d:'ملزمة الدرس، محفوظة في حساب الطالب.'},
+  {t:'كويز',d:'بيتصحح فورًا، فالغلط بيتلحق قبل ما نكمل.'},
+  {t:'امتحان',d:'امتحان الفصل، والنتيجة للطالب وولي الأمر.'}
+];
+const FACTS = [['6','الأسئلة'],['15 دقيقة','الوقت'],['فوري','التصحيح'],['مسموحة','الإعادة']];
+const MOCK = [['الحديد — أعداد التأكسد','سهل'],['الكشف عن Fe²⁺ و Fe³⁺','متوسط'],['التركيز المولاري — مسألة','متوسط'],['سؤال من امتحان سابق','امتحان']];
 
-function render(key){
-  const d = TOPICS[key]; if(!d) return;
-  detail.style.opacity = 0;
-  detail.style.transform = 'translateY(10px)';
-  setTimeout(()=>{
-    document.getElementById('d-sym').textContent = d.sym;
-    document.getElementById('d-name').textContent = d.name;
-    document.getElementById('d-meta').textContent = d.meta;
-    document.getElementById('d-lesson').href = 'lesson.html';
-    document.getElementById('d-exam').href = 'exam.html';
-    chain.innerHTML = d.steps.map((s,i)=>`
-      <div class="step anim2">
-        <span class="n">0${i+1}</span>
-        <h4>${s.t}</h4>
-        <p>${s.d}</p>
-        <span class="tag">${s.tag}</span>
-      </div>`).join('');
-    [...chain.children].forEach((c,i)=>{ c.style.transitionDelay = (i*60)+'ms'; });
-    detail.style.opacity = 1;
-    detail.style.transform = 'none';
-    requestAnimationFrame(()=>{ [...chain.children].forEach(c=>{ c.classList.add('in'); settle(c); }); });
-  }, 220);
-  document.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-selected', String(t.dataset.el===key)));
+const panel = document.getElementById('panel');
+const body  = document.getElementById('stage-body');
+const stages= document.getElementById('stages');
+let current = 'fe', stage = 'lesson', busy = false;
+
+function stageHTML(key, s){
+  const d = TOPICS[key];
+  if(s === 'lesson') return `
+    <div class="split">
+      <div>
+        <div class="outline">
+          ${d.steps.map((x,i)=>`<div class="item u"><span class="n">0${i+1}</span><h4>${x.t}</h4><p>${x.d}</p><span class="tag">${x.tag}</span></div>`).join('')}
+        </div>
+        <div class="row-actions u">
+          <a class="btn btn-primary" href="lesson.html">افتح الدرس</a>
+          <a class="btn btn-line" href="exam.html">امتحان الدرس</a>
+        </div>
+      </div>
+      <div class="figure u"><img src="assets/portrait.png" alt="الأستاذ أحمد عبدالعال"></div>
+    </div>`;
+  if(s === 'steps') return `
+    <div class="steps5">
+      ${METHOD.map((x,i)=>`<div class="u"><span class="n">0${i+1}</span><h4>${x.t}</h4><p>${x.d}</p></div>`).join('')}
+    </div>
+    <div class="row-actions u"><a class="btn btn-line" href="course.html">شوف الطريقة كاملة</a></div>`;
+  if(s === 'exam') return `
+    <div class="facts">
+      ${FACTS.map(f=>`<div class="fact u"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}
+    </div>
+    <div class="row-actions u">
+      <a class="btn btn-primary" href="exam.html">ابدأ الامتحان</a>
+      <a class="btn btn-line" href="lesson.html">درس نموذجي</a>
+    </div>`;
+  return `
+    <div class="mock u">
+      <div class="mock-bar"><i></i><i></i><i></i><span>لوحة المدرس</span></div>
+      <div class="mock-body">
+        <nav class="mock-rail">
+          <a class="on" href="teacher.html">امتحان جديد</a>
+          <a href="teacher.html">الفصل الأول</a>
+          <a href="teacher.html">الفصل الثاني</a>
+          <a href="teacher.html">امتحانات منشورة</a>
+          <a href="teacher.html">نتائج الطلبة</a>
+        </nav>
+        <div class="mock-list">
+          ${MOCK.map(r=>`<div class="mock-row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}
+        </div>
+      </div>
+    </div>
+    <div class="row-actions u"><a class="btn btn-primary" href="teacher.html">افتح شاشة المدرس</a></div>`;
 }
 
-document.querySelectorAll('.tile').forEach(t=>{
-  t.addEventListener('click', ()=>{
-    render(t.dataset.el);
-    const top = detail.getBoundingClientRect().top + window.scrollY - 96;
-    window.scrollTo({top, behavior:'smooth'});
+function fill(){
+  body.innerHTML = stageHTML(current, stage);
+  const items = [...body.querySelectorAll('.u')];
+  items.forEach((el,i)=>{
+    el.style.transitionDelay = (i*70)+'ms';
+    requestAnimationFrame(()=>el.classList.add('in'));
   });
-});
-
-render('fe');
-
-/* دخول متتابع عند التمرير */
-/* بعد الدخول نشيل كلاس الحركة، عشان الـ hover يشتغل */
-function settle(el){
-  setTimeout(()=>{
-    el.classList.remove('anim','anim2','in');
-    el.style.transitionDelay = '';
-  }, 900);
 }
-const io = new IntersectionObserver(es=>{
-  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); settle(e.target); io.unobserve(e.target); } });
-},{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.anim').forEach(el=>{
-  const sibs = [...el.parentElement.children].filter(c=>c.classList.contains('anim'));
-  el.style.transitionDelay = (sibs.indexOf(el)*60)+'ms';
-  io.observe(el);
+
+function setStage(s, animate){
+  stage = s;
+  [...stages.children].forEach(b=>b.setAttribute('aria-selected', String(b.dataset.stage===s)));
+  if(!animate){ fill(); return; }
+  body.style.transition = 'opacity 160ms ease, translate 160ms ease';
+  body.style.opacity = 0; body.style.translate = '0 8px';
+  setTimeout(()=>{ fill(); body.style.opacity = 1; body.style.translate = '0 0'; }, 170);
+}
+
+function open(key, scroll){
+  if(busy) return;
+  const same = key === current;
+  current = key;
+  const d = TOPICS[key];
+  const row = document.querySelector(`.cell[data-el="${key}"]`).closest('.trow');
+  document.querySelectorAll('.cell').forEach(c=>c.setAttribute('aria-selected', String(c.dataset.el===key)));
+  document.getElementById('p-sym').textContent = d.sym;
+  document.getElementById('p-name').textContent = d.name;
+  document.getElementById('p-meta').textContent = d.meta;
+
+  const needsMove = panel.previousElementSibling !== row;
+  if(!needsMove && !same){ fill(); if(scroll) panel.scrollIntoView({block:'start',behavior:'smooth'}); return; }
+
+  busy = true;
+  panel.classList.remove('open');
+  setTimeout(()=>{
+    if(needsMove) row.insertAdjacentElement('afterend', panel);
+    fill();
+    requestAnimationFrame(()=>{
+      panel.classList.add('open');
+      busy = false;
+      if(scroll) panel.scrollIntoView({block:'start',behavior:'smooth'});
+    });
+  }, 200);
+}
+
+document.querySelectorAll('.cell').forEach(c=>{
+  c.addEventListener('click', ()=>open(c.dataset.el, true));
+  c.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(c.dataset.el,true); } });
 });
+stages.addEventListener('click', e=>{
+  const b = e.target.closest('.stage'); if(!b) return;
+  if(b.dataset.stage === stage) return;
+  setStage(b.dataset.stage, true);
+});
+
+/* دخول الخلايا على التحميل */
+const cells = [...document.querySelectorAll('.cell')];
+cells.forEach((c,i)=>{
+  c.style.transitionDelay = (i*45)+'ms';
+  requestAnimationFrame(()=>c.classList.add('in'));
+});
+
+setStage('lesson', false);
+open('fe', false);

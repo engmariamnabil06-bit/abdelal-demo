@@ -102,3 +102,19 @@ of defect twice. Each one is checked by looking at the rendered page, not by rea
 | 7 | Verified at 1280 and 390, and the screenshots are looked at. | Full-page render at both widths, then the hero, the grid, each section and the footer opened at native size and inspected. No clipped text, no overflow, no element that only works at one width. |
 
 The report to Mariam names which of the seven were checked.
+
+## 9. Structure — the table is the page
+
+The chemistry platform does not put the curriculum in a section below a hero. The periodic
+grid **is** the first screen: three full-bleed period rows of two, three and four elements,
+edge to edge, symbols set at 50–108px so they read as structure rather than decoration.
+
+Selecting an element does not jump to another page or a section below. The panel unfolds
+directly under the row that holds the element (`grid-template-rows: 0fr → 1fr`, 520ms), and
+the lesson, the steps, the exam and the teacher screen are stages *inside* that panel — they
+switch in place, each block staggering in at 70ms. Moving the selection to another period
+collapses the panel, re-inserts it under the new row and unfolds it again, so the page never
+grows into a stack of sections.
+
+Craft references (not arrangement): uidiscovery.com/websites/education, land-book.com,
+a1.gallery. The arrangement is the subject's own: the table.

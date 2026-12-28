@@ -4,184 +4,69 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الأستاذ أحمد عبدالعال — كيمياء المرحلة الثانوية</title>
-<meta name="description" content="صفحة نموذجية للأستاذ أحمد عبدالعال: كيمياء المرحلة الثانوية، من أول مبدأ لآخر سؤال في الامتحان.">
-<link rel="icon" href="assets/face.png">
-<link rel="stylesheet" href="assets/ds.css?v=6">
+<meta name="description" content="منهج الكيمياء كجدول دوري: اضغط العنصر يفتح الدرس والخطوات والامتحان في مكانه.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/ds.css?v=7">
 </head>
 <body id="top">
 
 <div class="band demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
 
-<header class="hdr">
-  <div class="wrap hdr-in">
-    <a class="brand" href="index.html">
-      <b>أحمد عبدالعال</b>
-      <small>كيمياء · المرحلة الثانوية · سوهاج</small>
-    </a>
-    <nav class="nav">
-      <a href="#table">المنهج</a>
-      <a href="#method">الطريقة</a>
-      <a href="#exam">الامتحان</a>
-      <a href="#teacher">المدرس</a>
-    </nav>
-    <a class="btn btn-primary" href="login.html">دخول الطالب</a>
-  </div>
+<header class="nav">
+  <a class="brand" href="#top">
+    <img src="assets/face.png" alt="">
+    <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية · سوهاج</small></span>
+  </a>
+  <nav class="navlinks">
+    <a href="#table">المنهج</a>
+    <a href="exam.html">الامتحان</a>
+    <a href="teacher.html">شاشة المدرس</a>
+  </nav>
+  <a class="btn btn-primary" href="login.html">دخول الطالب</a>
 </header>
 
-<section class="sec hero">
-  <div class="wrap">
-    <div class="grid hero-in">
-      <div class="hero-copy c-7">
-        <span class="micro anim">كيمياء · أولى وتانية وتالتة ثانوي</span>
-        <h1 class="anim">الكيمياء من أول مبدأ إلى <em>آخر سؤال</em> في الامتحان.</h1>
-        <p class="anim">أشرح الكيمياء من الأساس — درس واحد في المرة، وفصل واحد في المرة، لحد ما أفكار الدرس وأسئلة الامتحانات تبقى في إيدك.</p>
-        <div class="hero-cta anim">
-          <a class="btn btn-primary" href="#table">افتح المنهج</a>
-          <a class="btn btn-line" href="lesson.html">شوف درس نموذجي</a>
-        </div>
-      </div>
-      <div class="hero-fig c-5">
-        <img src="assets/portrait.png" alt="الأستاذ أحمد عبدالعال">
-      </div>
-    </div>
-    <div class="hero-stats">
-      <div class="anim"><b>3</b><span>سنوات ثانوية — من الأولى للتالتة</span></div>
-      <div class="anim"><b>عام وأزهر</b><span>نفس المنهج، الفرعين</span></div>
-      <div class="anim"><b>10+</b><span>سنين في تدريس الكيمياء</span></div>
-    </div>
+<p class="cue">اضغط على أي عنصر — الدرس والخطوات والامتحان يفتحوا في مكانهم.</p>
+
+<main class="ptable" id="table" role="tablist" aria-label="منهج الكيمياء">
+  <div class="trow" data-period="01" style="--n:2">
+    <div class="tlabel"><b>01</b><span>أولى ثانوي</span></div>
+    <button class="cell" role="tab" data-el="fd" aria-selected="false"><span class="sym">Fd</span><span class="nm">أساسيات الكيمياء</span></button>
+    <button class="cell" role="tab" data-el="cl" aria-selected="false"><span class="sym">Cl</span><span class="nm">الخواص الجمعية</span></button>
   </div>
-</section>
-
-<section class="sec" id="table">
-  <div class="wrap">
-    <div class="grid">
-      <div class="sec-head c-6 anim">
-        <span class="micro">المنهج</span>
-        <h2>كل موضوع عنصر.</h2>
-        <p>اختار عنصر، وتفتح سلسلة الدرس تحته — من أول فكرة لحد الكويز في آخر الدرس.</p>
-      </div>
-    </div>
-
-    <div class="ptable" role="tablist" aria-label="منهج الكيمياء">
-      <div class="prow">
-        <div class="prow-label"><b>الدورة 01</b><span>أولى ثانوي</span></div>
-        <div class="tile-wrap tw-2">
-          <button class="tile anim" role="tab" data-el="fd"><span class="go">←</span><span class="sym">Fd</span><span class="nm">أساسيات الكيمياء</span></button>
-          <button class="tile anim" role="tab" data-el="cl"><span class="go">←</span><span class="sym">Cl</span><span class="nm">الخواص الجمعية</span></button>
-        </div>
-      </div>
-      <div class="prow">
-        <div class="prow-label"><b>الدورة 02</b><span>تانية ثانوي</span></div>
-        <div class="tile-wrap tw-3">
-          <button class="tile anim" role="tab" data-el="mc"><span class="go">←</span><span class="sym">Mc</span><span class="nm">التركيز المولاري</span></button>
-          <button class="tile anim" role="tab" data-el="sv"><span class="go">←</span><span class="sym">Sv</span><span class="nm">مسائل المحاليل</span></button>
-          <button class="tile anim" role="tab" data-el="rr"><span class="go">←</span><span class="sym">Rr</span><span class="nm">قاعدة المستطيل</span></button>
-        </div>
-      </div>
-      <div class="prow">
-        <div class="prow-label"><b>الدورة 03</b><span>تالتة ثانوي</span></div>
-        <div class="tile-wrap tw-4">
-          <button class="tile anim" role="tab" data-el="qa"><span class="go">←</span><span class="sym">Qa</span><span class="nm">التحليل النوعي</span></button>
-          <button class="tile anim" role="tab" data-el="fe"><span class="go">←</span><span class="sym">Fe</span><span class="nm">الحديد — الدرس الثالث</span></button>
-          <button class="tile anim" role="tab" data-el="io"><span class="go">←</span><span class="sym">Io</span><span class="nm">الكشف عن الأيونات</span></button>
-          <button class="tile anim" role="tab" data-el="pp"><span class="go">←</span><span class="sym">Pp</span><span class="nm">امتحانات سابقة</span></button>
-        </div>
-      </div>
-    </div>
-
-    <div class="detail" id="detail" aria-live="polite">
-      <div class="detail-top">
-        <span class="detail-sym" id="d-sym">Fe</span>
-        <div>
-          <h3 id="d-name">الحديد — الدرس الثالث</h3>
-          <span class="meta" id="d-meta">تالتة ثانوي · الفصل الثاني، الدرس الثالث</span>
-        </div>
-        <div class="detail-actions">
-          <a class="btn btn-primary" id="d-lesson" href="lesson.html">افتح الدرس</a>
-          <a class="btn btn-line" id="d-exam" href="exam.html">امتحان الدرس</a>
-        </div>
-      </div>
-      <div class="chain" id="d-chain"></div>
-    </div>
+  <div class="trow" data-period="02" style="--n:3">
+    <div class="tlabel"><b>02</b><span>تانية ثانوي</span></div>
+    <button class="cell" role="tab" data-el="mc" aria-selected="false"><span class="sym">Mc</span><span class="nm">التركيز المولاري</span></button>
+    <button class="cell" role="tab" data-el="sv" aria-selected="false"><span class="sym">Sv</span><span class="nm">مسائل المحاليل</span></button>
+    <button class="cell" role="tab" data-el="rr" aria-selected="false"><span class="sym">Rr</span><span class="nm">قاعدة المستطيل</span></button>
   </div>
-</section>
-
-<section class="sec" id="method" style="border-top:1px solid var(--color-line)">
-  <div class="wrap">
-    <div class="grid">
-      <div class="sec-head c-6 anim">
-        <span class="micro">الطريقة</span>
-        <h2>درس واحد، خمس خطوات.</h2>
-        <p>نفس الخمس خطوات في كل موضوع — عشان مفيش حاجة تتساب للصدفة بين درس ودرس.</p>
-      </div>
-    </div>
-    <div class="rail">
-      <div class="anim"><span class="micro">01</span><b>شرح</b><span class="body-s">من أول فكرة، من غير ما نفترض إن حاجة متعروفة.</span></div>
-      <div class="anim"><span class="micro">02</span><b>حل</b><span class="body-s">مسائل الدرس، سؤال ورا سؤال.</span></div>
-      <div class="anim"><span class="micro">03</span><b>ملزمة</b><span class="body-s">ملزمة الدرس، محفوظة في حساب الطالب.</span></div>
-      <div class="anim"><span class="micro">04</span><b>كويز</b><span class="body-s">بيتصحح فورًا، فالغلط يتلحق قبل ما نكمل.</span></div>
-      <div class="anim"><span class="micro">05</span><b>امتحان</b><span class="body-s">امتحان الفصل، والنتيجة للطالب وولي الأمر.</span></div>
-    </div>
+  <div class="trow" data-period="03" style="--n:4">
+    <div class="tlabel"><b>03</b><span>تالتة ثانوي</span></div>
+    <button class="cell" role="tab" data-el="qa" aria-selected="false"><span class="sym">Qa</span><span class="nm">التحليل النوعي</span></button>
+    <button class="cell" role="tab" data-el="fe" aria-selected="true"><span class="sym">Fe</span><span class="nm">الحديد</span></button>
+    <button class="cell" role="tab" data-el="io" aria-selected="false"><span class="sym">Io</span><span class="nm">الكشف عن الأيونات</span></button>
+    <button class="cell" role="tab" data-el="pp" aria-selected="false"><span class="sym">Pp</span><span class="nm">امتحانات سابقة</span></button>
   </div>
-</section>
 
-<section class="sec" id="exam">
-  <div class="wrap">
-    <div class="exam">
-      <div class="grid">
-        <div class="exam-copy c-7 anim">
-          <span class="micro">الفصل الثاني · امتحان</span>
-          <h2>التحليل النوعي</h2>
-          <p>الكشف عن الأيونات وأعداد التأكسد. اختيار من متعدد، بيتصحح فور التسليم، مع الإجابة الصحيحة والسبب جنب كل سؤال.</p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="exam.html">ابدأ الامتحان</a>
-            <a class="btn btn-line" href="lesson.html">درس نموذجي</a>
-          </div>
+  <section class="panel" id="panel" aria-live="polite">
+    <div class="panel-in">
+      <div class="panel-head">
+        <span class="big-sym" id="p-sym">Fe</span>
+        <div class="panel-title">
+          <h2 id="p-name">الحديد — الدرس الثالث</h2>
+          <span class="meta" id="p-meta">تالتة ثانوي · الفصل الثاني، الدرس الثالث</span>
         </div>
-        <div class="exam-side c-5 anim">
-          <div class="rowline"><div><span class="k">الأسئلة</span></div><b>6</b></div>
-          <div class="rowline"><div><span class="k">الوقت</span></div><b>15 دقيقة</b></div>
-          <div class="rowline"><div><span class="k">التصحيح</span></div><b>فوري</b></div>
-          <div class="rowline"><div><span class="k">الإعادة</span></div><b>مسموحة</b></div>
+        <div class="stages" id="stages" role="tablist" aria-label="مراحل الدرس">
+          <button class="stage" data-stage="lesson" aria-selected="true">الدرس</button>
+          <button class="stage" data-stage="steps" aria-selected="false">الخطوات</button>
+          <button class="stage" data-stage="exam" aria-selected="false">الامتحان</button>
+          <button class="stage" data-stage="teacher" aria-selected="false">شاشة المدرس</button>
         </div>
       </div>
+      <div class="stage-body" id="stage-body"></div>
     </div>
-  </div>
-</section>
-
-<section class="sec" id="teacher" style="border-top:1px solid var(--color-line)">
-  <div class="wrap">
-    <div class="grid">
-      <div class="sec-head c-6 anim">
-        <span class="micro">المدرس</span>
-        <h2>الامتحان بيتبني من الدروس اللي شرحتها.</h2>
-        <p>اختار الدرس، ولّد الأسئلة من محتواه، عدّل اللي تحبه، وانشر. الامتحان يبقى متاح للطلبة على طول.</p>
-      </div>
-    </div>
-    <div class="panel anim">
-      <div class="panel-bar"><i></i><i></i><i></i><span>لوحة المدرس</span></div>
-      <div class="panel-body">
-        <nav class="panel-rail">
-          <a class="on" href="teacher.html">امتحان جديد</a>
-          <a href="teacher.html">الفصل الأول</a>
-          <a href="teacher.html">الفصل الثاني</a>
-          <a href="teacher.html">امتحانات منشورة</a>
-          <a href="teacher.html">نتائج الطلبة</a>
-        </nav>
-        <div class="panel-main">
-          <div class="p-row"><span>الحديد — أعداد التأكسد</span><span class="badge">سهل</span></div>
-          <div class="p-row"><span>الكشف عن <bdi>Fe²⁺</bdi> و<bdi>Fe³⁺</bdi></span><span class="badge">متوسط</span></div>
-          <div class="p-row"><span>التركيز المولاري — مسألة</span><span class="badge">متوسط</span></div>
-          <div class="p-row"><span>سؤال من امتحان سابق</span><span class="badge">امتحان</span></div>
-          <div style="display:flex;gap:var(--sp-2);margin-top:var(--sp-3);flex-wrap:wrap">
-            <a class="btn btn-primary" href="teacher.html">افتح شاشة المدرس</a>
-            <a class="btn btn-line" href="exam.html">شوف امتحان جاهز</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
+</main>
 
 <footer class="band ft">
   <div class="wrap">
@@ -207,6 +92,6 @@
   </div>
 </footer>
 
-<script src="assets/ds.js"></script>
+<script src="assets/ds.js?v=7"></script>
 </body>
 </html>
