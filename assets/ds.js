@@ -66,17 +66,12 @@ let current = 'fe', stage = 'lesson', busy = false;
 function stageHTML(key, s){
   const d = TOPICS[key];
   if(s === 'lesson') return `
-    <div class="split">
-      <div>
-        <div class="outline">
-          ${d.steps.map((x,i)=>`<div class="item u"><span class="n">0${i+1}</span><h4>${x.t}</h4><p>${x.d}</p><span class="tag">${x.tag}</span></div>`).join('')}
-        </div>
-        <div class="row-actions u">
-          <a class="btn btn-primary" href="lesson.html">افتح الدرس</a>
-          <a class="btn btn-line" href="exam.html">امتحان الدرس</a>
-        </div>
-      </div>
-      <div class="figure u"><img src="assets/portrait.png" alt="الأستاذ أحمد عبدالعال"></div>
+    <div class="outline">
+      ${d.steps.map((x,i)=>`<div class="item u"><span class="n">0${i+1}</span><h4>${x.t}</h4><p>${x.d}</p><span class="tag">${x.tag}</span></div>`).join('')}
+    </div>
+    <div class="row-actions u">
+      <a class="btn btn-primary" href="lesson.html">افتح الدرس</a>
+      <a class="btn btn-line" href="exam.html">امتحان الدرس</a>
     </div>`;
   if(s === 'steps') return `
     <div class="steps5">
