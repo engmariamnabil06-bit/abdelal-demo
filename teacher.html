@@ -3,56 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>لوحة المدرس — منصة الكيمياجي</title>
-<link rel="icon" href="assets/face.jpg">
-<link rel="stylesheet" href="assets/style.css?v=2">
-<link rel="stylesheet" href="assets/footer.css?v=2">
-
+<title>لوحة المدرس — إنشاء امتحان ونتايج الطلبة | أحمد عبدالعال</title>
+<meta name="description" content="لوحة المدرس: توليد امتحان من بنك أسئلة المنهج، تعديل الصياغة، النشر، ومتابعة درجات الطلبة في الامتحانات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/ds2.css?v=10">
 </head>
 <body id="top">
-<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية لمستر أحمد عبدالعال، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
-<header class="nav">
+
+<div class="demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
+
+<header class="subnav">
   <div class="wrap nav-in">
     <a class="brand" href="index.html">
-      <span class="mark" aria-hidden="true"></span>
-      <span><b>منصة الكيمياجي</b><span>مستر أحمد عبدالعال · كيمياء ثانوية</span></span>
+      <img src="assets/face.png" alt="">
+      <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية</small></span>
     </a>
-    <nav class="nav-links">
-      <a href="#chain">المنهج</a>
-      <a href="#elements">العناصر</a>
-      <a href="#method">طريقة الحصة</a>
-      <a href="teacher.html">لوحة المدرس</a>
-      <a href="exam.html">الامتحان</a>
-      <a href="#platform">المنصة</a>
+    <nav class="navlinks">
+      <a href="index.html#grades">الصفوف</a>
+      <a href="course.html">المنهج</a>
+      <a href="lesson.html">درس نموذجي</a>
+      <a href="exam.html">الامتحانات</a>
+      <a href="teacher.html">شاشة المدرس</a>
     </nav>
-    <a class="btn btn-orange" href="login.html">دخول الطلبة</a>
+    <a class="btn btn-ghost btn-sm" href="login.html">دخول الطالب</a>
   </div>
 </header>
-<section style="padding-top:44px">
+
+<section class="page">
   <div class="wrap">
-    <div class="sec-head" style="margin-bottom:22px">
-      <span class="eyebrow">لوحة المدرس</span>
-      <h2>اعمل امتحان من درس من دروسك</h2>
-      <p>اختار الباب، ولّد الأسئلة من محتوى الدرس، عدّل الصياغة، وبعدين انشر — الامتحان يظهر للطلبة على طول.</p>
-    </div>
-    <div class="builder" id="builder">
-      <aside class="b-side">
-        <h4>الفصول</h4>
-        <div id="b-chapters"></div>
-      </aside>
-      <div class="b-main">
-        <div id="b-questions"></div>
-        <div class="b-actions">
-          <button class="btn btn-teal" id="b-generate" type="button">ولّد الأسئلة من الدرس</button>
-          <button class="btn btn-orange" id="b-publish" type="button">انشر الامتحان</button>
-          <span class="b-status" id="b-status"></span>
+    <div class="crumb"><a href="index.html">الرئيسية</a><i>/</i><span>لوحة المدرس</span></div>
+    <h1 class="page-h1">لوحة <span style="color:var(--mint)">المدرس</span></h1>
+    <p class="page-lede">الامتحان بيتولّد من بنك أسئلة مربوط بدروس المنهج، تعدّل الصياغة قبل النشر، وبعد كده بتشوف درجة كل طالب في الامتحان.</p>
+
+    <div class="tgrid">
+      <div>
+        <div class="panel">
+          <div class="panel-h">
+            <div>
+              <span class="eyebrow">امتحان جديد</span>
+              <h2 style="margin-top:8px">اعمل امتحان من درس من دروسك</h2>
+            </div>
+            <span class="chip">٤ أسئلة</span>
+          </div>
+          <p class="panel-sub">اختار الصف، وبعدين ولّد الأسئلة من الدرس. الأسئلة بتظهر قابلة للتعديل قبل النشر.</p>
+          <div class="bchips" id="b-chapters"></div>
+          <div class="qlist" id="b-questions"></div>
+          <div class="pub-row">
+            <button class="btn btn-solid btn-sm" id="b-generate" type="button">ولّد الأسئلة من الدرس</button>
+            <button class="btn btn-ghost btn-sm" id="b-publish" type="button">انشر الامتحان</button>
+            <span class="pub-status" id="b-status"></span>
+          </div>
         </div>
       </div>
+
+      <aside>
+        <div class="panel">
+          <div class="panel-h"><h3>بنك الأسئلة</h3></div>
+          <ul class="rail-list" id="b-bank"></ul>
+        </div>
+        <div class="panel">
+          <div class="panel-h"><h3>آخر امتحان</h3></div>
+          <ul class="rail-list">
+            <li><span>الباب الثاني — التحليل الكيميائي</span><b>منشور</b></li>
+            <li><span>الأسئلة</span><b class="rail-k">6</b></li>
+            <li><span>الزمن</span><b class="rail-k">15:00</b></li>
+            <li><span>سلّموا</span><b class="rail-k">5</b></li>
+          </ul>
+        </div>
+      </aside>
     </div>
-    <div class="note" style="margin-top:20px">الأسئلة هنا بتتولّد من بنك أسئلة مربوط بدروس المنهج — نفس اللي هيحصل لما المنصة تتركب على محتوى المستر الحقيقي.</div>
+
+    <div class="panel" style="margin-top:clamp(22px,3vw,36px)">
+      <div class="panel-h">
+        <div>
+          <span class="eyebrow">النتايج</span>
+          <h2 style="margin-top:8px">نتايج الطلبة</h2>
+        </div>
+        <span class="chip">امتحان الباب الثاني · ٦ أسئلة</span>
+      </div>
+      <table class="tbl res-tbl">
+        <thead><tr><th>الطالب</th><th>الدرجة</th><th>النسبة</th><th>الحالة</th></tr></thead>
+        <tbody>
+          <tr><td>طالب ١</td><td dir="ltr" style="text-align:right">6 / 6</td><td><span class="sbar"><i style="width:100%"></i></span>100%</td><td><span class="tag ok">مكتمل</span></td></tr>
+          <tr><td>طالب ٢</td><td dir="ltr" style="text-align:right">5 / 6</td><td><span class="sbar"><i style="width:83%"></i></span>83%</td><td><span class="tag ok">مكتمل</span></td></tr>
+          <tr><td>طالب ٣</td><td dir="ltr" style="text-align:right">4 / 6</td><td><span class="sbar"><i style="width:67%"></i></span>67%</td><td><span class="tag ok">مكتمل</span></td></tr>
+          <tr><td>طالب ٤</td><td dir="ltr" style="text-align:right">3 / 6</td><td><span class="sbar"><i style="width:50%"></i></span>50%</td><td><span class="tag warn">محتاج مراجعة</span></td></tr>
+          <tr><td>طالب ٥</td><td dir="ltr" style="text-align:right">2 / 6</td><td><span class="sbar"><i style="width:33%"></i></span>33%</td><td><span class="tag warn">محتاج مراجعة</span></td></tr>
+        </tbody>
+      </table>
+      <div class="exam-facts" style="margin-top:18px">
+        <span>متوسط الدرجات <b>4.0</b> من 6</span><span>أعلى درجة <b>6 / 6</b></span><span>أقل درجة <b>2 / 6</b></span><span>٥ تسليمات</span>
+      </div>
+    </div>
+
+    <div class="note" style="margin-top:26px">اللوحة دي شكل الشاشة اللي بيشوفها المدرس على المنصة: توليد الأسئلة، النشر، ومتابعة الدرجات. الأسماء هنا محايدة لأنها شاشة عرض للفكرة.</div>
   </div>
 </section>
-<script>window.BUILDER={"chapters": [{"name": "First Secondary", "lessons": ["الخواص الجمعية للمحلول", "التركيز والمسائل"], "bank": [{"q": "الخاصية الجمعية للمحلول بتعتمد على إيه؟", "opts": ["عدد جزيئات المذاب", "نوع المذاب", "لون المحلول", "كثافة المذيب"], "a": 0}, {"q": "الضغط البخاري للمحلول بيقل لما…", "opts": ["تركيز المذاب يزيد", "درجة الحرارة تقل", "حجم المذيب يزيد", "نوع المذاب يتغير"], "a": 0}, {"q": "الأسموزية هي انتقال المذيب من…", "opts": ["محلول مخفف لمركز", "مركز لمخفف", "ساخن لبارد", "فوق لتحت"], "a": 0}, {"q": "الخاصية الجمعية اللي بتتقاس بالضغط الأسموزي هي…", "opts": ["الضغط الأسموزي نفسه", "اللزوجة", "الكثافة", "معامل الانكسار"], "a": 0}]}, {"name": "Second Secondary", "lessons": ["التركيز المولاري", "قاعدة المستطيل"], "bank": [{"q": "التركيز المولاري = ؟", "opts": ["عدد المولات ÷ الحجم باللتر", "الكتلة ÷ الحجم", "المولات × الحجم", "الحجم ÷ المولات"], "a": 0}, {"q": "قاعدة المستطيل بتستخدم في…", "opts": ["تخفيف المحاليل", "حساب الكثافة", "قياس الضغط", "حساب الحرارة"], "a": 0}, {"q": "لو خففت محلول بـ M₁V₁ = M₂V₂، عدد المولات…", "opts": ["ثابت", "بيزيد", "بيقل", "بيتضاعف"], "a": 0}, {"q": "وحدة التركيز المولاري هي…", "opts": ["مول/لتر", "جرام/لتر", "مول/كجم", "لتر/مول"], "a": 0}]}, {"name": "Third Secondary", "lessons": ["الكشف عن الأيونات", "الدرس الثالث: الحديد"], "bank": [{"q": "الكاشف اللي بيكشف عن الحديديك بيدّي راسب…", "opts": ["بني محمر", "أبيض", "أخضر", "أزرق"], "a": 0}, {"q": "عدد تأكسد الحديد في Fe₂O₃؟", "opts": ["+3", "+2", "0", "−3"], "a": 0}, {"q": "الحديد بيتأكسد لما يفقد…", "opts": ["إلكترونات", "بروتونات", "نيوترونات", "ذرات"], "a": 0}, {"q": "أيون الحديدوز في المحلول لونه…", "opts": ["أخضر باهت", "بني محمر", "أزرق", "أصفر"], "a": 0}]}], "perExam": 4};</script>
+
 <footer class="ft">
   <div class="ft-glow"></div>
   <div class="wrap">
@@ -83,8 +131,8 @@
         <a href="terms.html">الشروط والأحكام</a>
       </nav>
 
-      <nav class="ft-col" aria-label="المدرس">
-        <h4>المدرس</h4>
+      <nav class="ft-col" aria-label="تواصل">
+        <h4>تواصل</h4>
         <a href="tel:01148667935" dir="ltr" style="text-align:start">01148667935</a>
         <a href="https://wa.me/201148667935" target="_blank" rel="noopener">واتساب</a>
         <a href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener">صفحة الفيسبوك</a>
@@ -113,6 +161,54 @@
     </div>
   </div>
 </footer>
-<script src="assets/app.js"></script>
+<script>window.BUILDER={"chapters": [{"name": "الصف الأول الثانوي", "lessons": ["الخواص الجمعية للمحلول", "التركيز والمسائل"], "bank": [{"q": "الخاصية الجمعية للمحلول بتعتمد على إيه؟", "opts": ["عدد جزيئات المذاب", "نوع المذاب", "لون المحلول", "كثافة المذيب"], "a": 0}, {"q": "الضغط البخاري للمحلول بيقل لما…", "opts": ["تركيز المذاب يزيد", "درجة الحرارة تقل", "حجم المذيب يزيد", "نوع المذاب يتغير"], "a": 0}, {"q": "الأسموزية هي انتقال المذيب من…", "opts": ["محلول مخفف لمركز", "مركز لمخفف", "ساخن لبارد", "فوق لتحت"], "a": 0}, {"q": "الخاصية الجمعية اللي بتتقاس بالضغط الأسموزي هي…", "opts": ["الضغط الأسموزي نفسه", "اللزوجة", "الكثافة", "معامل الانكسار"], "a": 0}]}, {"name": "الصف الثاني الثانوي", "lessons": ["التركيز المولاري", "قاعدة المستطيل"], "bank": [{"q": "التركيز المولاري = ؟", "opts": ["عدد المولات ÷ الحجم باللتر", "الكتلة ÷ الحجم", "المولات × الحجم", "الحجم ÷ المولات"], "a": 0}, {"q": "قاعدة المستطيل بتستخدم في…", "opts": ["تخفيف المحاليل", "حساب الكثافة", "قياس الضغط", "حساب الحرارة"], "a": 0}, {"q": "لو خففت محلول بـ M₁V₁ = M₂V₂، عدد المولات…", "opts": ["ثابت", "بيزيد", "بيقل", "بيتضاعف"], "a": 0}, {"q": "وحدة التركيز المولاري هي…", "opts": ["مول/لتر", "جرام/لتر", "مول/كجم", "لتر/مول"], "a": 0}]}, {"name": "الصف الثالث الثانوي", "lessons": ["الكشف عن الأيونات", "الدرس الثالث: الحديد"], "bank": [{"q": "الكاشف اللي بيكشف عن الحديديك بيدّي راسب…", "opts": ["بني محمر", "أبيض", "أخضر", "أزرق"], "a": 0}, {"q": "عدد تأكسد الحديد في Fe₂O₃؟", "opts": ["+3", "+2", "0", "−3"], "a": 0}, {"q": "الحديد بيتأكسد لما يفقد…", "opts": ["إلكترونات", "بروتونات", "نيوترونات", "ذرات"], "a": 0}, {"q": "أيون الحديدوز في المحلول لونه…", "opts": ["أخضر باهت", "بني محمر", "أزرق", "أصفر"], "a": 0}]}], "perExam": 4};</script>
+<script>
+(function(){
+  var d=window.BUILDER, st={chap:0,items:[]};
+  var chips=document.getElementById('b-chapters'), list=document.getElementById('b-questions'),
+      status=document.getElementById('b-status'), bank=document.getElementById('b-bank');
+  d.chapters.forEach(function(c,i){
+    var b=document.createElement('button'); b.type='button'; b.className='bchip'+(i===0?' on':'');
+    b.textContent=c.name+' · '+c.lessons.length+' دروس';
+    b.addEventListener('click',function(){
+      st.chap=i; st.items=[];
+      chips.querySelectorAll('.bchip').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on'); draw(); status.textContent='';
+    });
+    chips.appendChild(b);
+    var li=document.createElement('li');
+    li.innerHTML='<span>'+c.name+'</span><b class="rail-k">'+c.bank.length+'</b>';
+    bank.appendChild(li);
+  });
+  function draw(){
+    list.innerHTML='';
+    if(!st.items.length){
+      list.innerHTML='<div class="panel-sub" style="margin:0">اختار الصف اللي عايز تولّد منه، وبعدين دوس «ولّد الأسئلة من الدرس».</div>';
+      return;
+    }
+    st.items.forEach(function(it,i){
+      var card=document.createElement('div'); card.className='qcard';
+      var h='<span class="qn">سؤال '+(i+1)+'</span><input type="text" value="'+it.q+'">';
+      it.opts.forEach(function(o,j){
+        h+='<div class="orow'+(j===it.a?' ok-row':'')+'"><span class="qn" style="letter-spacing:0">'+String.fromCharCode(65+j)+'</span><input type="text" value="'+o+'"><span class="ok">'+(j===it.a?'الإجابة ✓':'')+'</span></div>';
+      });
+      card.innerHTML=h;
+      list.appendChild(card);
+    });
+  }
+  document.getElementById('b-generate').addEventListener('click',function(){
+    var c=d.chapters[st.chap];
+    st.items=c.bank.slice(0,d.perExam||4).map(function(x){return {q:x.q,opts:x.opts.slice(),a:x.a}});
+    draw(); status.textContent='اتولّد '+st.items.length+' أسئلة من «'+c.lessons[0]+'» — راجعهم وعدّل قبل النشر.';
+  });
+  var pub=document.getElementById('b-publish');
+  pub.addEventListener('click',function(){
+    if(!st.items.length){status.textContent='ولّد أسئلة الأول.';return}
+    status.textContent='اتنشر ✓ — الامتحان ظهر لطلبة '+d.chapters[st.chap].name+' على المنصة.';
+    pub.textContent='منشور ✓'; pub.disabled=true; pub.style.opacity='.55';
+  });
+  draw();
+})();
+</script>
 </body>
 </html>

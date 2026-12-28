@@ -3,34 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تسجيل الدخول — منصة الكيمياجي</title>
-<link rel="icon" href="assets/face.jpg">
-<link rel="stylesheet" href="assets/style.css?v=1">
-<link rel="stylesheet" href="assets/footer.css?v=2">
+<title>دخول الطالب — منصة الكيمياجي | أحمد عبدالعال</title>
+<meta name="description" content="دخول الطالب على منصة الكيمياء: المحاضرات والملازم والامتحانات، ومتابعة التقدم في كل باب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/ds2.css?v=10">
 </head>
 <body id="top">
 
-<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية لمستر أحمد عبدالعال، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
+<div class="demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
 
-<header class="nav">
+<header class="subnav">
   <div class="wrap nav-in">
-    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>منصة الكيمياجي</b><span>مستر أحمد عبدالعال · كيمياء</span></span></a>
-    <a class="btn btn-line" style="margin-inline-start:auto" href="index.html">رجوع للصفحة</a>
+    <a class="brand" href="index.html">
+      <img src="assets/face.png" alt="">
+      <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية</small></span>
+    </a>
+    <nav class="navlinks">
+      <a href="index.html#grades">الصفوف</a>
+      <a href="course.html">المنهج</a>
+      <a href="lesson.html">درس نموذجي</a>
+      <a href="exam.html">الامتحانات</a>
+      <a href="teacher.html">شاشة المدرس</a>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="login.html">دخول الطالب</a>
   </div>
 </header>
 
-<div class="auth">
-  <div class="auth-card">
-    <div class="top"><span class="mark"></span><div><b style="font-size:17px;display:block;line-height:1.2">منصة الكيمياجي</b><span style="font-size:11.5px;color:var(--muted)">كيمياء · المرحلة الثانوية</span></div></div>
-    <h1>ادخل على حسابك</h1>
-    <p class="sub">حساب واحد بيفتح لك المحاضرات والملازم والامتحانات</p>
-    <form onsubmit="return false">
-      <div class="field"><label for="id">رقم الموبايل أو الإيميل</label><input id="id" type="text" placeholder="01xxxxxxxxx" autocomplete="username"></div>
-      <div class="field"><label for="pw">كلمة السر</label><input id="pw" type="password" placeholder="••••••••" autocomplete="current-password"></div>
-      <button class="btn btn-teal" type="submit">دخول</button>
-    </form>
+<section class="page">
+  <div class="wrap">
+    <div class="auth-grid">
+      <div>
+        <div class="crumb"><a href="index.html">الرئيسية</a><i>/</i><span>دخول الطالب</span></div>
+        <h1 class="page-h1">ادخل على <span style="color:var(--mint)">حسابك</span></h1>
+        <p class="page-lede">حساب واحد بيفتح لك المحاضرات والملازم والامتحانات، وبيحفظ تقدّمك في كل باب.</p>
+        <form class="auth-form" onsubmit="return false">
+          <div class="field"><label for="id">رقم الموبايل أو الإيميل</label><input id="id" type="text" placeholder="01xxxxxxxxx" autocomplete="username"></div>
+          <div class="field"><label for="pw">كلمة السر</label><input id="pw" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+          <button class="btn btn-solid" type="submit">دخول</button>
+          <p class="auth-help">نسيت كلمة السر؟ <a href="https://wa.me/201148667935" target="_blank" rel="noopener">كلّم الأستاذ على واتساب</a> وهو بيعملها لك من جديد.</p>
+        </form>
+      </div>
+      <div class="auth-fig">
+        <img src="assets/photos/lab-2.jpg" alt="">
+        <div class="float-card">
+          <span class="eyebrow">تقدّمك</span>
+          <b>الباب الثاني — التحليل الكيميائي</b>
+          <div class="prog"><i style="width:64%"></i></div>
+          <span class="float-meta">٣ من ٥ دروس · ٦٤٪</span>
+        </div>
+      </div>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">شاشة الطالب</span>
+        <h2>اللي بتشوفه بعد الدخول</h2>
+      </div>
+      <p>تقدّمك في المنهج، آخر نتيجة، والدرس الجاي — كله في شاشة واحدة بدل ما تدور على حاجة.</p>
+    </div>
+    <div class="dash-grid">
+      <div class="dcard">
+        <span class="eyebrow">التقدم</span>
+        <h3 style="margin-top:8px">المنهج</h3>
+        <div class="prog-row"><div class="pr-h"><span>الصف الثالث الثانوي</span><b>٦٤٪</b></div><div class="prog"><i style="width:64%"></i></div></div>
+        <div class="prog-row"><div class="pr-h"><span>الصف الثاني الثانوي</span><b>٤٠٪</b></div><div class="prog"><i style="width:40%"></i></div></div>
+        <div class="prog-row"><div class="pr-h"><span>الصف الأول الثانوي</span><b>١٠٠٪</b></div><div class="prog"><i style="width:100%"></i></div></div>
+        <a class="link-more" href="course.html">افتح المنهج <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+      </div>
+      <div class="dcard">
+        <span class="eyebrow">آخر نتيجة</span>
+        <h3 style="margin-top:8px">امتحان الباب الثاني</h3>
+        <div class="big-score"><b>4 / 6</b><span>٦٧٪</span></div>
+        <p class="panel-sub" style="margin-top:12px">الأسئلة اللي غلطت فيها: الكشف عن الحديديك، وتأكسد الكبريت في H₂SO₄.</p>
+        <a class="link-more" href="exam.html">راجع الامتحان <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+      </div>
+      <div class="dcard">
+        <span class="eyebrow">الجاي</span>
+        <h3 style="margin-top:8px">الدرس الرابع</h3>
+        <p class="panel-sub" style="margin-top:10px">التحليل الكيميائي — الكشف عن الشقوق الحمضية والقاعدية. الشرح والملزمة والكويز بعد الحصة.</p>
+        <div class="exam-facts" style="margin-top:14px"><span>كويز قصير</span><span>ملزمة PDF</span></div>
+        <a class="link-more" href="lesson.html">افتح الدرس <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <footer class="ft">
   <div class="ft-glow"></div>
@@ -62,8 +123,8 @@
         <a href="terms.html">الشروط والأحكام</a>
       </nav>
 
-      <nav class="ft-col" aria-label="المدرس">
-        <h4>المدرس</h4>
+      <nav class="ft-col" aria-label="تواصل">
+        <h4>تواصل</h4>
         <a href="tel:01148667935" dir="ltr" style="text-align:start">01148667935</a>
         <a href="https://wa.me/201148667935" target="_blank" rel="noopener">واتساب</a>
         <a href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener">صفحة الفيسبوك</a>
@@ -92,6 +153,5 @@
     </div>
   </div>
 </footer>
-
 </body>
 </html>

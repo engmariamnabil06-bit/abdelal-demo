@@ -3,56 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>امتحان الباب الثاني — منصة الكيمياجي</title>
-<link rel="icon" href="assets/face.jpg">
-<link rel="stylesheet" href="assets/style.css?v=2">
-<link rel="stylesheet" href="assets/footer.css?v=2">
-
+<title>امتحان الباب الثاني — التحليل الكيميائي | أحمد عبدالعال</title>
+<meta name="description" content="امتحان الباب الثاني في كيمياء تالتة ثانوي: الكشف عن الأيونات والحديد. ٦ أسئلة في ١٥ دقيقة بتصحيح فوري وإجابة معلّمة لكل سؤال.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/ds2.css?v=10">
 </head>
 <body id="top">
-<div class="demo">نسخة تجريبية من <b>إديوكوفا</b> — صفحة نموذجية لمستر أحمد عبدالعال، اتعملت لعرض الفكرة ولسه مش منشورة باسمه.</div>
-<header class="nav">
+
+<div class="demo">نسخة تجريبية من <b>Edukova</b> — صفحة نموذجية للأستاذ أحمد عبدالعال، لعرض الفكرة. غير منشورة باسمه.</div>
+
+<header class="subnav">
   <div class="wrap nav-in">
     <a class="brand" href="index.html">
-      <span class="mark" aria-hidden="true"></span>
-      <span><b>منصة الكيمياجي</b><span>مستر أحمد عبدالعال · كيمياء ثانوية</span></span>
+      <img src="assets/face.png" alt="">
+      <span><b>أحمد عبدالعال</b><small>كيمياء · المرحلة الثانوية</small></span>
     </a>
-    <nav class="nav-links">
-      <a href="#chain">المنهج</a>
-      <a href="#elements">العناصر</a>
-      <a href="#method">طريقة الحصة</a>
-      <a href="teacher.html">لوحة المدرس</a>
-      <a href="exam.html">الامتحان</a>
-      <a href="#platform">المنصة</a>
+    <nav class="navlinks">
+      <a href="index.html#grades">الصفوف</a>
+      <a href="course.html">المنهج</a>
+      <a href="lesson.html">درس نموذجي</a>
+      <a href="exam.html">الامتحانات</a>
+      <a href="teacher.html">شاشة المدرس</a>
     </nav>
-    <a class="btn btn-orange" href="login.html">دخول الطلبة</a>
+    <a class="btn btn-ghost btn-sm" href="login.html">دخول الطالب</a>
   </div>
 </header>
-<section style="padding-top:44px">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:22px">
-      <span class="eyebrow">امتحان الباب الثاني</span>
-      <h2>التحليل الكيميائي — الكشف عن الأيونات والحديد</h2>
-      <p>امتحان قصير على الباب الثاني. جاوب على الأسئلة وسلّم، والتصحيح والإجابة الصح لكل سؤال بتظهر على طول.</p>
+
+<section class="page">
+  <div class="wrap"><div class="exam-shell">
+    <div class="crumb"><a href="index.html">الرئيسية</a><i>/</i><a href="course.html">تالتة ثانوي</a><i>/</i><a href="course.html">التحليل الكيميائي</a><i>/</i><span>امتحان الباب الثاني</span></div>
+    <h1 class="page-h1">امتحان <span style="color:var(--mint)">الباب الثاني</span></h1>
+    <p class="page-lede">التحليل الكيميائي — الكشف عن الأيونات والحديد. الأسئلة بنفس شكل أسئلة الامتحان، وبعد التسليم بتشوف درجتك والإجابة الصح لكل سؤال.</p>
+    <div class="exam-facts">
+      <span><b>٦</b> أسئلة</span><span><b>١٥</b> دقيقة</span><span><b>تصحيح فوري</b> بعد التسليم</span><span>الباب الثاني · الصف الثالث الثانوي</span>
     </div>
-    <div class="exam-head">
+
+    <div class="exam-bar">
       <div class="progress"><i id="exam-progress"></i></div>
       <div class="timer" id="timer" data-min="15"><small>الوقت</small><span>15:00</span></div>
     </div>
-    <div id="exam-app"></div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
-      <button class="btn btn-orange" id="exam-submit" type="button">سلّم الامتحان</button>
-      <button class="btn btn-line" id="exam-again" type="button">أعد المحاولة</button>
+
+    <div id="exam-app" class="exam-list"></div>
+
+    <div class="exam-actions">
+      <button class="btn btn-solid" id="exam-submit" type="button">سلّم الامتحان</button>
+      <button class="btn btn-ghost" id="exam-again" type="button">أعد المحاولة</button>
     </div>
+
     <div class="result" id="exam-result">
       <div class="big">0 / 6</div>
       <div class="sub"></div>
       <div class="bar"><i></i></div>
     </div>
-    <div class="note" style="margin-top:22px">الأسئلة نموذجية على الباب الثاني، بنفس شكل أسئلة الامتحان. مفيش هنا نتيجة محفوظة ولا بيانات طلبة.</div>
-  </div>
+
+    <div class="note" style="margin-top:26px">الأسئلة نموذجية على الباب الثاني، بنفس شكل أسئلة الامتحان. مفيش هنا نتيجة محفوظة ولا بيانات طلبة.</div>
+  </div></div>
 </section>
-<script>window.EXAM={"minutes": 15, "questions": [{"q": "عدد تأكسد الحديد في كبريتات الحديدوز FeSO₄؟", "opts": ["+2", "+3", "0", "−2"], "a": 0, "why": "كبريتات الحديدوز فيها الحديد ثنائي التأكسد، والسلفات −2 فبتوازنها."}, {"q": "أي كاشف بيدّي راسب بني محمر مع أيون الحديديك Fe³⁺؟", "opts": ["هيدروكسيد الصوديوم", "حمض الهيدروكلوريك", "محلول النشادر المخفف باردًا", "كلوريد الباريوم"], "a": 0, "why": "هيدروكسيد الصوديوم بيدّي راسب بني محمر من هيدروكسيد الحديديك، وده الكشف المميز ليه."}, {"q": "في التفاعل Fe + CuSO₄ → FeSO₄ + Cu، الحديد بيتأكسد ولا بيختزل؟", "opts": ["بيتأكسد لأنه فقد إلكترونات", "بيختزل لأنه اكتسب إلكترونات", "مبيحصلش تغير في تأكسده", "بيتأكسد وبيختزل في نفس الوقت"], "a": 0, "why": "الحديد حول من Fe⁰ لـ Fe²⁺، يعني فقد إلكترونين، وده تأكسد."}, {"q": "محلول فيه 0.5 مول من المذاب في 2 لتر، التركيز المولاري = ؟", "opts": ["0.25 M", "0.5 M", "1 M", "2 M"], "a": 0, "why": "التركيز المولاري = عدد المولات ÷ الحجم باللتر = 0.5 ÷ 2 = 0.25."}, {"q": "لون أيون الحديدوز Fe²⁺ في المحلول؟", "opts": ["أخضر باهت", "بني محمر", "أزرق غامق", "عديم اللون تمامًا"], "a": 0, "why": "أيون الحديدوز بيدي اللون الأخضر الباهت، والحديديك هو اللي بني مصفر."}, {"q": "عدد تأكسد الكبريت في H₂SO₄؟", "opts": ["+6", "+4", "−2", "0"], "a": 0, "why": "الهيدروجين +1 والأكسجين −2، فمجموعهم +2 − 8 = −6، والكبريت +6 عشان التعادل."}]};</script>
+
 <footer class="ft">
   <div class="ft-glow"></div>
   <div class="wrap">
@@ -83,8 +91,8 @@
         <a href="terms.html">الشروط والأحكام</a>
       </nav>
 
-      <nav class="ft-col" aria-label="المدرس">
-        <h4>المدرس</h4>
+      <nav class="ft-col" aria-label="تواصل">
+        <h4>تواصل</h4>
         <a href="tel:01148667935" dir="ltr" style="text-align:start">01148667935</a>
         <a href="https://wa.me/201148667935" target="_blank" rel="noopener">واتساب</a>
         <a href="https://www.facebook.com/101111215536972" target="_blank" rel="noopener">صفحة الفيسبوك</a>
@@ -113,6 +121,7 @@
     </div>
   </div>
 </footer>
+<script>window.EXAM={"minutes": 15, "questions": [{"q": "عدد تأكسد الحديد في كبريتات الحديدوز FeSO₄؟", "opts": ["+2", "+3", "0", "−2"], "a": 0, "why": "كبريتات الحديدوز فيها الحديد ثنائي التأكسد، والسلفات −2 فبتوازنها."}, {"q": "أي كاشف بيدّي راسب بني محمر مع أيون الحديديك Fe³⁺؟", "opts": ["هيدروكسيد الصوديوم", "حمض الهيدروكلوريك", "محلول النشادر المخفف باردًا", "كلوريد الباريوم"], "a": 0, "why": "هيدروكسيد الصوديوم بيدّي راسب بني محمر من هيدروكسيد الحديديك، وده الكشف المميز ليه."}, {"q": "في التفاعل Fe + CuSO₄ → FeSO₄ + Cu، الحديد بيتأكسد ولا بيختزل؟", "opts": ["بيتأكسد لأنه فقد إلكترونات", "بيختزل لأنه اكتسب إلكترونات", "مبيحصلش تغير في تأكسده", "بيتأكسد وبيختزل في نفس الوقت"], "a": 0, "why": "الحديد حول من Fe⁰ لـ Fe²⁺، يعني فقد إلكترونين، وده تأكسد."}, {"q": "محلول فيه 0.5 مول من المذاب في 2 لتر، التركيز المولاري = ؟", "opts": ["0.25 M", "0.5 M", "1 M", "2 M"], "a": 0, "why": "التركيز المولاري = عدد المولات ÷ الحجم باللتر = 0.5 ÷ 2 = 0.25."}, {"q": "لون أيون الحديدوز Fe²⁺ في المحلول؟", "opts": ["أخضر باهت", "بني محمر", "أزرق غامق", "عديم اللون تمامًا"], "a": 0, "why": "أيون الحديدوز بيدي اللون الأخضر الباهت، والحديديك هو اللي بني مصفر."}, {"q": "عدد تأكسد الكبريت في H₂SO₄؟", "opts": ["+6", "+4", "−2", "0"], "a": 0, "why": "الهيدروجين +1 والأكسجين −2، فمجموعهم +2 − 8 = −6، والكبريت +6 عشان التعادل."}]};</script>
 <script src="assets/app.js"></script>
 </body>
 </html>
