@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+/* standalone footer for pages still on the old stylesheets */
+.ft,.ft *{box-sizing:border-box}
+.ft{font-family:'IBM Plex Sans Arabic',sans-serif;direction:rtl;text-align:right}
+/* footer — RecallDose register */
+.ft{position:relative;overflow:hidden;background:#030A08;border-top:1px solid rgba(241,245,242,.08);padding-block:clamp(56px,7vw,96px) 26px}
+.ft::before{content:'';position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,rgba(95,211,166,.45),transparent)}
+.ft-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 12% 0%,rgba(95,211,166,.10),transparent 46%),radial-gradient(ellipse at 88% 82%,rgba(95,211,166,.05),transparent 42%)}
+.ft-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(230px,1.5fr) repeat(3,minmax(120px,1fr));gap:clamp(20px,3vw,40px)}
+.ft-brand-mark{width:44px;height:44px;border-radius:12px;overflow:hidden;border:1px solid rgba(241,245,242,.14);background:linear-gradient(145deg,#123028,#0A1A15);box-shadow:0 10px 26px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.06)}
+.ft-brand-mark img{width:100%;height:100%;object-fit:cover}
+.ft-brand-top{display:flex;align-items:center;gap:12px}
+.ft-brand-name{font-size:17px;font-weight:600;letter-spacing:.01em}
+.ft-statement{margin-top:18px;font-size:13.5px;line-height:1.95;color:rgba(241,245,242,.72);max-width:268px}
+.ft-label{margin-top:22px;font-size:10.5px;letter-spacing:.18em;color:rgba(241,245,242,.50)}
+.ft-creator{display:inline-flex;align-items:center;gap:7px;margin-top:9px;font-size:13.5px;color:#F1F5F2;border-bottom:1px solid rgba(241,245,242,.18);padding-bottom:2px;transition:color 200ms,border-color 200ms}
+.ft-creator:hover{color:#8BE7C4;border-color:rgba(95,211,166,.5)}
+.ft-creator svg{width:13px;height:13px;opacity:.8}
+.ft-col h4{margin:0 0 18px;font-size:10.5px;font-weight:500;letter-spacing:.16em;color:rgba(241,245,242,.55)}
+.ft-col a,.ft-col span{display:block;font-size:13.5px;line-height:1.5;color:rgba(241,245,242,.72);margin-bottom:13px;transition:color 180ms}
+.ft-col a:hover{color:#F1F5F2}
+.ft-note{font-size:11.5px!important;line-height:1.75!important;color:rgba(241,245,242,.50)!important;margin-top:4px}
+.ft-div{position:relative;z-index:2;height:1px;background:rgba(241,245,242,.08);margin-top:clamp(36px,4.5vw,56px)}
+.ft-reach{position:relative;z-index:2;display:flex;align-items:center;gap:18px;padding-block:22px;flex-wrap:wrap}
+.ft-reach-label{font-size:10.5px;letter-spacing:.18em;color:rgba(241,245,242,.50)}
+.ft-pills{display:flex;gap:10px;flex-wrap:wrap}
+.ft-pill{display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 18px;border:1px solid rgba(241,245,242,.16);border-radius:999px;background:rgba(255,255,255,.02);font-size:13.5px;color:rgba(241,245,242,.72);transition:border-color 220ms,color 220ms,background 220ms,transform 220ms cubic-bezier(.16,1,.3,1)}
+.ft-pill:hover{border-color:rgba(95,211,166,.55);color:#fff;background:rgba(95,211,166,.07);transform:translateY(-1px)}
+.ft-pill svg{width:15px;height:15px;opacity:.85}
+.ft-word{position:relative;z-index:1;margin-top:clamp(16px,2vw,26px);text-align:center;font-family:'Amiri',serif;font-weight:700;font-size:clamp(66px,16vw,232px);line-height:.92;letter-spacing:0;color:transparent;-webkit-text-stroke:1px rgba(241,245,242,.12);user-select:none;white-space:nowrap;overflow:hidden}
+.ft-bot{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:clamp(26px,3vw,40px);padding-top:22px;border-top:1px solid rgba(241,245,242,.08);font-size:12.5px;color:rgba(241,245,242,.50)}
+.ft-copy{color:rgba(241,245,242,.50)}
+.ft-credit{display:flex;align-items:center;gap:9px;direction:ltr;color:rgba(241,245,242,.50)}
+.ft-credit a{color:rgba(241,245,242,.72);border-bottom:1px solid rgba(241,245,242,.16);padding-bottom:1px}
+.ft-credit a:hover{color:#F1F5F2}
+.ft-top{display:inline-flex;align-items:center;gap:8px;color:rgba(241,245,242,.72);transition:color 180ms}
+.ft-top:hover{color:#8BE7C4}
+@media (max-width:1100px){
+  .ft-in{grid-template-columns:1fr 1fr}
+  .ft-word{font-size:clamp(48px,11vw,120px)}
+}
+@media (max-width:720px){
+  .ft-in{grid-template-columns:1fr;gap:30px}
+  .ft-word{font-size:clamp(40px,15vw,72px);-webkit-text-stroke-width:.8px}
+  .ft-bot{flex-direction:column;align-items:flex-start;gap:12px}
+}
